@@ -1510,6 +1510,45 @@
     "name": "⚽ DEPORTES BRASIL",
     "samples": [
       {
+        "name": "SPORTV 1",
+        "url": "https://abbfz7naaaaaaaamlleqwa446ufun.ta.bia-cf.live.pv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+        "type": "CLEARKEY",
+        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
+        "icono": "https://i.postimg.cc/Z0kvKRsR/images-(97).jpg",
+        "headers": {
+          "Origin": "https://www.primevideo.com",
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+        },
+        "status": "ok"
+      },
+      {
+        "name": "SPORTV 2",
+        "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd?aws.sessionId=a57b713d-66c0-4b39-9dea-987451b920b8&amznDtid=AOAGZA014O5RE&encoding=segmentBase",
+        "type": "CLEARKEY",
+        "key": "3de028eafb3b2caffec03be1c1c818b3:8fbdd8a9ae6748696bb13e547bb093fc ",
+        "icono": "https://i.postimg.cc/Z0kvKRsR/images-(97).jpg",
+        "headers": {
+          "Origin": "https://www.primevideo.com",
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+        },
+        "status": "ok"
+      },
+      {
+        "name": "SPORTV 3",
+        "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
+        "type": "CLEARKEY",
+        "key": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3",
+        "icono": "https://i.postimg.cc/Z0kvKRsR/images-(97).jpg",
+        "headers": {
+          "Origin": "https://www.primevideo.com",
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+        },
+        "status": "ok"
+      },
+      {
         "name": "PREMIERE CLUBES",
         "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
         "type": "CLEARKEY",
@@ -1554,45 +1593,6 @@
         "type": "CLEARKEY",
         "key": "e23365c2ad97870c871712b73f0d6195:58709c714320bb862dbd07270df81c94",
         "icono": "https://i.postimg.cc/q7Bh7WwQ/images-(96).jpg",
-        "headers": {
-          "Origin": "https://www.primevideo.com",
-          "Referer": "https://www.primevideo.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        },
-        "status": "ok"
-      },
-      {
-        "name": "SPORTV 1",
-        "url": "https://abbfz7naaaaaaaamlleqwa446ufun.ta.bia-cf.live.pv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-        "type": "CLEARKEY",
-        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
-        "icono": "https://i.postimg.cc/Z0kvKRsR/images-(97).jpg",
-        "headers": {
-          "Origin": "https://www.primevideo.com",
-          "Referer": "https://www.primevideo.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        },
-        "status": "ok"
-      },
-      {
-        "name": "SPORTV 2",
-        "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd?aws.sessionId=a57b713d-66c0-4b39-9dea-987451b920b8&amznDtid=AOAGZA014O5RE&encoding=segmentBase",
-        "type": "CLEARKEY",
-        "key": "3de028eafb3b2caffec03be1c1c818b3:8fbdd8a9ae6748696bb13e547bb093fc ",
-        "icono": "https://i.postimg.cc/Z0kvKRsR/images-(97).jpg",
-        "headers": {
-          "Origin": "https://www.primevideo.com",
-          "Referer": "https://www.primevideo.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        },
-        "status": "ok"
-      },
-      {
-        "name": "SPORTV 3",
-        "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
-        "type": "CLEARKEY",
-        "key": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3",
-        "icono": "https://i.postimg.cc/Z0kvKRsR/images-(97).jpg",
         "headers": {
           "Origin": "https://www.primevideo.com",
           "Referer": "https://www.primevideo.com/",
