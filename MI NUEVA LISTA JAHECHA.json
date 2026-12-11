@@ -1576,9 +1576,9 @@
       },
       {
         "name": "PREMIERE 3",
-        "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
+        "url": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
         "type": "CLEARKEY",
-        "key": "4942eebd598b5727c5cc484cc62b52e8:d23f7433798a652a7d4f6791d9e1036c",
+        "key": "d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8",
         "icono": "https://i.postimg.cc/q7Bh7WwQ/images-(96).jpg",
         "headers": {
           "Origin": "https://www.primevideo.com",
