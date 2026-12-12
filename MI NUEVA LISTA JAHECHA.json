@@ -1,6 +1,6 @@
 {
   "#1": {
-    "name": "🇵🇾 ⚽ TIGO SPORTS EVENTOS ",
+    "name": "🇵🇾 ⚽ EVENTOS PY ",
     "samples": [
       {
         "name": "TIGO 1",
@@ -2032,7 +2032,7 @@
     ]
   },
   "#12": {
-    "name": "SONY CINEMAS",
+    "name": "🎬 SONY CINEMAS",
     "samples": [
       {
         "name": "SONY ONE EXITOS",
@@ -2057,6 +2057,136 @@
     ]
   },
   "#13": {
+    "name": "🎬 RUNTIME FULL",
+    "samples": [
+      {
+        "name": "RUNTIME CINE",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2152"
+      },
+      {
+        "name": "RUNTIME FAMILIA ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=3528"
+      },
+      {
+        "name": "RUNTIME CRIMEN",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=3533"
+      },
+      {
+        "name": "RUNTIME TERROR ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=3529"
+      },
+      {
+        "name": "RUNTIME COMEDIA ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2551"
+      },
+      {
+        "name": "RUNTIME ACCIÓN ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2550"
+      },
+      {
+        "name": "RUNTIME PELÍCULAS ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2649"
+      },
+      {
+        "name": "RUNTIME ESPANTO ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6126&avod=1&coppa=0&is_lat=0"
+      },
+      {
+        "name": "RUNTIME AGUILA ROJA ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15230"
+      },
+      {
+        "name": "RUNTIME ROMANCE ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6119&avod=1&coppa=0&is_lat=0"
+      },
+      {
+        "name": "RUNTIME CLASICO ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=3053"
+      },
+      {
+        "name": "RUNTIME CURRO JIMÉNEZ ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm8vvEUrc-MuVylBO5nRBike0_gR7ZwOi1d6r6Z3dkOw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=3435"
+      }
+    ]
+  },
+  "#14": {
+    "name": "🎬 FREE TV FULL",
+    "samples": [
+      {
+        "name": "FREE TV ACCIÓN ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoJnL85PDvaSWsOiLY0yR5anZgTb06tRc2HAg1E2f_DA&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16317"
+      },
+      {
+        "name": "FREE TV FAMILIA ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxzCSfIH7BSW-fH4KOgCU1fcsXBW3bBXHDGyfF725Ogg&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16471"
+      },
+      {
+        "name": "FREE TV DRAMA ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPpsfbQsS0JvJ-WQAq2VDJzECbc2T2oeN6R_OnOSh35Q&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16316"
+      },
+      {
+        "name": "FREE TV ESTELAR ",
+        "icono": "https://cdn.phototourl.com/anon/2026-12-06-02f31f11-2f1c-45e7-87f1-1ece314f120f.jpg",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16318"
+      },
+      {
+        "name": "FREE TV CLASICO ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRNW4ajJN0o4Srko_EdkAIl43TdZhygVMJOBGBihL1D8Jp0MLRiLaoMC8&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16324"
+      },
+      {
+        "name": "FREE TV TERROR ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuVqMqvl7iGPjbE7cZ88Ct-SmKtpEnVP5tnkRiA98ouw&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16319"
+      },
+      {
+        "name": "FREE TV SURENO ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd0WWlQDVbFYyYeOaMpdGAzOJ9hIif1w8C-bhDyxTFlg&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=16323"
+      },
+      {
+        "name": "FREE TV BANDA ",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpqcd1DM6PRmZzprXY7DEnOzA89H8ePFqxW3qUY0drHA&s",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16465"
+      }
+    ]
+  },
+  "#15": {
+    "name": "🎃 ESPECIAL HALLOWEEN FULL",
+    "samples": [
+      {
+        "name": "MIEDO TV ",
+        "icono": "https://cdn.phototourl.com/anon/2026-12-09-2b253ae5-d1b7-46cf-aed0-1b7d1843d3b6.jpg",
+        "url": "https://streams2.sofast.tv/ptnr-stirr/genre-Movies/lang-Spanish/ctgr-Movies/title-MI-MIEDO-CANAL-SPA/sofastplayout/bf03a5cc-e672-9612-ef64-5296cfdb_HLS/playlist.m3u8"
+      },
+      {
+        "name": "HORROR TV",
+        "icono": "https://cdn.phototourl.com/anon/2026-12-09-994b7e35-3fdb-4ff7-9a40-37ce1adaf3ed.jpg",
+        "url": "https://streams2.sofast.tv/ptnr-yupptv/title-HORROR-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/93dc292b-cbcf-4988-ab97-94feced4c14b/master.m3u8"
+      },
+      {
+        "name": "GRITOS TV",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTt_04SYwmQgFtApp3Hgp_3Pf1p09cC3qIe3uzA9-L3DfGd-JuxRQV1Cw&s",
+        "url": "https://streams2.sofast.tv/ptnr-stirr/genre-Movies/lang-Spanish/ctgr-Movies/title-TRINIAN-GRITOS-TV-SPA/vglive-sk-187404/playlist.m3u8"
+      }
+    ]
+  },
+  "#16": {
     "name": "🧸 INFANTILES",
     "samples": [
       {
@@ -2256,7 +2386,7 @@
       }
     ]
   },
-  "#14": {
+  "#17": {
     "name": "🌍 DOCUMENTALES Y CULTURALES",
     "samples": [
       {
@@ -2561,7 +2691,7 @@
       }
     ]
   },
-  "#15": {
+  "#18": {
     "name": "❤️ NOVELAS Y ENTRETENIMIENTO",
     "samples": [
       {
@@ -2641,7 +2771,7 @@
       }
     ]
   },
-  "#16": {
+  "#19": {
     "name": "🙏 RELIGIOSOS",
     "samples": [
       {
@@ -2691,7 +2821,7 @@
       }
     ]
   },
-  "#17": {
+  "#20": {
     "name": "🎵 MÚSICA",
     "samples": [
       {
@@ -3242,7 +3372,7 @@
       }
     ]
   },
-  "#18": {
+  "#21": {
     "name": "📰 NOTICIAS INTERNACIONALES",
     "samples": [
       {
