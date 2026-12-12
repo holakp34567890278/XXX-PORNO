@@ -3,8 +3,8 @@
     "name": "🇵🇾 ⚽ EVENTOS PY ",
     "samples": [
       {
-        "name": "TIGO 1",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryfD3M6t1A4mLhgUUna5rokiGO-KJ6ss7CoTp6VzUow&s=10",
+        "name": "EVENTO 1",
+        "logo": "https://cdn.phototourl.com/anon/2026-11-14-0a07931d-9fbc-4a9f-8023-a080383a4e16.png",
         "mpd": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
         "key": null,
         "headers": {
@@ -15,8 +15,32 @@
         "status": "mpd_download_failed"
       },
       {
-        "name": "TIGO 2",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryfD3M6t1A4mLhgUUna5rokiGO-KJ6ss7CoTp6VzUow&s=10",
+        "name": "EVENTO 2",
+        "logo": "https://cdn.phototourl.com/anon/2026-11-14-0a07931d-9fbc-4a9f-8023-a080383a4e16.png",
+        "mpd": "http://45.177.206.26:9000/live/canal17.flv",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "name": "EVENTO 3",
+        "logo": "https://cdn.phototourl.com/anon/2026-11-14-0a07931d-9fbc-4a9f-8023-a080383a4e16.png",
+        "mpd": "http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "name": "EVENTO 4",
+        "logo": "https://cdn.phototourl.com/anon/2026-11-14-0a07931d-9fbc-4a9f-8023-a080383a4e16.png",
         "mpd": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
         "key": null,
         "headers": {
@@ -27,8 +51,8 @@
         "status": "mpd_download_failed"
       },
       {
-        "name": "TIGO 3",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryfD3M6t1A4mLhgUUna5rokiGO-KJ6ss7CoTp6VzUow&s=10",
+        "name": "EVENTO 4",
+        "logo": "https://cdn.phototourl.com/anon/2026-11-14-0a07931d-9fbc-4a9f-8023-a080383a4e16.png",
         "mpd": "https://183.giatvcdn.com/ssh101/ssh101/tvgoti/playlist.m3u8",
         "key": null,
         "headers": {
