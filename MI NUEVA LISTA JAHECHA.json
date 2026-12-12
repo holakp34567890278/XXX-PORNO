@@ -65,7 +65,7 @@
     ]
   },
   "#2": {
-    "name": "🇵🇾 PARAGUAY PRINCIPAL",
+    "name": "🇵🇾 PARAGUAY GLOBAL",
     "samples": [
       {
         "number": 2,
@@ -73,7 +73,7 @@
         "callSign": "INFO FLOW",
         "id": "VqFIC6U0A6r5rRPXKCEE4A",
         "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/VqFIC6U0A6r5rRPXKCEE4A?tags=CH_LOGO",
-        "mpd": "https://edge-live19-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTMyNzQ3Iiwic2lwIjoiMTg2LjEzLjIwMS4xOTkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiIyNjRmZWFhNjVhZmI1MzMyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.npwrc7G29hGEj-lPCs9jW7fnB95_5pDuG1DTyKjPGDI8FAchlWNv02DHmFEyFk4cpmtQT4daLZkNhgpbRhCq7g==//live/c3eds/Canal2_PY/SA_Live_dash_enc/Canal2_PY.mpd",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzcxMzM1Iiwic2lwIjoiMTgxLjEyNC4xMjguNzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiIwYWM1MWUzYTUxYjkwZjRiIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQ5Iiwic291cmNlcyI6WzIxMCw4Nl19.3luwrM8KgIHQHrERlL8Rfe5Q99oMiHgHCHss9Hzop2T-_lSbOF2TFJddPiq1mESnKqPhUc_BqAx0X8kHRBkKhQ==/live/c3eds/Canal2_PY/SA_Live_dash_enc/Canal2_PY.mpd",
         "key": "13aebb8125517cba1db5e883acc6b13a:8cc191e144359f7c637420ff1a62af3f",
         "headers": {
           "Origin": "https://portal.app.flow.com.ar",
@@ -620,7 +620,7 @@
     ]
   },
   "#4": {
-    "name": "🇦🇷ARGENTINA PRINCIPAL",
+    "name": "🇦🇷ARGENTINA GLOBAL",
     "samples": [
       {
         "number": 48,
@@ -897,13 +897,13 @@
         "status": "ok"
       },
       {
-        "number": 101,
-        "name": "ESPN 2 HD",
-        "callSign": "ESPN 2 HD",
-        "id": "xKnV97ikPChURV31DHG-QA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/xKnV97ikPChURV31DHG-QA?tags=CH_LOGO",
-        "mpd": "https://edge-live19-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTMyNzQ3Iiwic2lwIjoiMTg2LjEzLjIwMS4xOTkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiIyNjRmZWFhNjVhZmI1MzMyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.npwrc7G29hGEj-lPCs9jW7fnB95_5pDuG1DTyKjPGDI8FAchlWNv02DHmFEyFk4cpmtQT4daLZkNhgpbRhCq7g==/live/c4eds/ESPN_PY/SA_Live_dash_enc/ESPN_PY.mpd",
-        "key": "4877bd947da661d72eb9cd6c42c0767b:d103d5e7c2d80f17e72b13f88071681c",
+        "number": 102,
+        "name": "ESPN HD",
+        "callSign": "ESPN HD",
+        "id": "YzyDW9aGxP2Ofdm9nXW3lA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/YzyDW9aGxP2Ofdm9nXW3lA?tags=CH_LOGO",
+        "mpd": "https://edge-live19-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTMyNzQ3Iiwic2lwIjoiMTg2LjEzLjIwMS4xOTkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiIyNjRmZWFhNjVhZmI1MzMyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.npwrc7G29hGEj-lPCs9jW7fnB95_5pDuG1DTyKjPGDI8FAchlWNv02DHmFEyFk4cpmtQT4daLZkNhgpbRhCq7g==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
+        "key": "88003c992a67f3221dc4502fcf4a8086:dade5af67461fdacecb721dbbb500fb1",
         "headers": {
           "Origin": "https://portal.app.flow.com.ar",
           "Referer": "https://portal.app.flow.com.ar/",
@@ -912,13 +912,13 @@
         "status": "ok"
       },
       {
-        "number": 102,
-        "name": "ESPN HD",
-        "callSign": "ESPN HD",
-        "id": "YzyDW9aGxP2Ofdm9nXW3lA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/YzyDW9aGxP2Ofdm9nXW3lA?tags=CH_LOGO",
-        "mpd": "https://edge-live19-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTMyNzQ3Iiwic2lwIjoiMTg2LjEzLjIwMS4xOTkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiIyNjRmZWFhNjVhZmI1MzMyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.npwrc7G29hGEj-lPCs9jW7fnB95_5pDuG1DTyKjPGDI8FAchlWNv02DHmFEyFk4cpmtQT4daLZkNhgpbRhCq7g==/live/c4eds/ESPN2_PY/SA_Live_dash_enc/ESPN2_PY.mpd",
-        "key": "88003c992a67f3221dc4502fcf4a8086:dade5af67461fdacecb721dbbb500fb1",
+        "number": 101,
+        "name": "ESPN 2 HD",
+        "callSign": "ESPN 2 HD",
+        "id": "xKnV97ikPChURV31DHG-QA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/xKnV97ikPChURV31DHG-QA?tags=CH_LOGO",
+        "mpd": "https://edge-live19-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTMyNzQ3Iiwic2lwIjoiMTg2LjEzLjIwMS4xOTkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiIyNjRmZWFhNjVhZmI1MzMyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.npwrc7G29hGEj-lPCs9jW7fnB95_5pDuG1DTyKjPGDI8FAchlWNv02DHmFEyFk4cpmtQT4daLZkNhgpbRhCq7g==/live/c4eds/ESPN_PY/SA_Live_dash_enc/ESPN_PY.mpd",
+        "key": "4877bd947da661d72eb9cd6c42c0767b:d103d5e7c2d80f17e72b13f88071681c",
         "headers": {
           "Origin": "https://portal.app.flow.com.ar",
           "Referer": "https://portal.app.flow.com.ar/",
@@ -1178,7 +1178,7 @@
       },
       {
         "name": "TYC SPORTS FAN",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScHumzKfvS_RvDQS6Sc3YbHZlC0zUwPeUQraOe9tan_w&s=10",
+        "image": "https://freecast.com/_next/image?url=https%3A%2F%2Fd3e3bui7xn67l.cloudfront.net%2Fcms_media%2Fmedia%2Flive%2Fchannel%2Ff9ed6770-e2fe-4147-81f6-a083cf6390d4-1771856213.119908.256x256.jpg&w=128&q=75",
         "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
       },
       {
