@@ -1377,13 +1377,6 @@
         "referer": "https://www.cdnclaroamx.com/"
       },
       {
-        "name": "CLARO SPORTS MX/C.A. EN VIVO",
-        "uri": "https://d14vi32khctxqc.cloudfront.net/live/0734bfb5-ca28-44a2-a241-00a95582e92d/live.isml/manifest.mpd",
-        "icono": "https://i.ibb.co/6chwhjB2/claro-sports.png?WORLDTV6",
-        "origin": "https://www.cdnclaroamx.com",
-        "referer": "https://www.cdnclaroamx.com/"
-      },
-      {
         "name": "CLARO SPORTS EN VIVO",
         "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/4eia4ypjxr/out/v1/2c628105d22c47dcb532e26968706a83/cenc.mpd",
         "drm_scheme": "clearkey",
@@ -1413,12 +1406,6 @@
         "user_agent": "Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36"
       },
       {
-        "name": "TyC  24",
-        "uri": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
-        "icono": "https://i.ibb.co/gGbp2pF/tyc-2026.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36"
-      },
-      {
         "name": "DIRECTV SPORTS ARG",
         "uri": "https://1cf44b5bdec84b56bd4ec71e0cbf33de.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1057/1057_DIRECTV_SPORTS_ARG_DASH/manifest.mpd",
         "drm_scheme": "clearkey",
@@ -1433,15 +1420,6 @@
         "drm_scheme": "clearkey",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=4cc211af8468e321973787bb61f55db4&keyid=054e17b9b99e3e0aa1e022d238635d35",
         "icono": "https://i.postimg.cc/hGDVfzgm/dsports-2.png?WORLDTV6",
-        "origin": "android_mobile.directvgo.com",
-        "user_agent": "dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1"
-      },
-      {
-        "name": "DIRECTV SPORTS HD ",
-        "uri": "https://b5cce558f58c4843a8264d282ebce3ec.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1071/1071_DIRECTV_SPORTS_HD_DASH/manifest.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=48d7040d3c5edf52115fd0b2ede3bdb0&keyid=7dbd6af5e0e530919642f53f4b9af775",
-        "icono": "https://i.postimg.cc/gcnKcwqB/dsports.png?WORLDTV6",
         "origin": "android_mobile.directvgo.com",
         "user_agent": "dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1"
       },
@@ -1474,20 +1452,11 @@
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
-        "name": "DSports Uruguay Básico",
+        "name": "DSports Uruguay ",
         "uri": "https://099ed2f3014c41e78f3c7bc29b21bc11.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1062/1062_DIRECTV_SPORTS_URU_DASH/manifest.mpd",
         "drm_scheme": "clearkey",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=5d75d58fac3ba91e20a024b268ac964f&keyid=d07dd2d8456e3b59acf9ae00379b8bfa",
         "icono": "https://i.postimg.cc/1RW8b69D/worldtv2.png?WORLDTV6",
-        "origin": "android_mobile.directvgo.com",
-        "user_agent": "dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1"
-      },
-      {
-        "name": "DSports Uruguay Plus",
-        "uri": "https://099ed2f3014c41e78f3c7bc29b21bc11.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1314/1314_DIRECTV_SPORTS_URU_PLUS_DASH/manifest.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=5d75d58fac3ba91e20a024b268ac964f&keyid=270132d9ff3f3065941539866728edd4",
-        "icono": "https://i.postimg.cc/bw68w0BN/worldtv2.png?WORLDTV6",
         "origin": "android_mobile.directvgo.com",
         "user_agent": "dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1"
       },
@@ -1526,38 +1495,6 @@
         "icono": "https://i.postimg.cc/gcnKcwqB/dsports.png?WORLDTV6",
         "referer": "https://www.primevideo.com/",
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "NBC",
-        "uri": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(khnl)/master.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=9778aa304c3c838580c7c45da34bc45b&keyid=00452acd36f22483b22308f047994854",
-        "icono": "https://i.ibb.co/ZdhGKSh/nbc.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "TELEMUNDO ARIZONA",
-        "uri": "https://live1-ott.izzigo.tv/out/u/dash/NOG1/TELEMUNDOARIZONAUSATCSHD/TELEMUNDOARIZONAUSATCSHD.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=4f50e6f011e60ca01ee561f27187e78f&keyid=1efe4add8fdf327c5f8d2a1c195e5c71",
-        "icono": "https://ver.zapitv.com/images/ch/213/LOGO/m/0",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "TELEMUNDO",
-        "uri": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(kvea)/master.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=72d631a66e635c60829a0fe7705516c1&keyid=ce7ab3022e753307997f58afe001bac4",
-        "icono": "https://ver.zapitv.com/images/ch/213/LOGO/m/0"
-      },
-      {
-        "name": "UNIVERSO",
-        "uri": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(universo-west)/master.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=7d9dbf8134535e1665e914fb7134ce47&keyid=069f3495380f3d25a8c03477067f7d1b",
-        "icono": "https://i.ibb.co/2SYRLkw/nbc-universo.png?WORLDTV6"
       },
       {
         "name": "TSN 1",
@@ -1663,49 +1600,6 @@
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
-        "name": "FOX 4K",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/lsilniwjf7/out/v1/fc40f22f10374517a2784e1d97cb23f4/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=20093db6455160fffed4c394def3193d&keyid=1f68713028d439ec03be07f56c1d6213",
-        "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/foxsports_logo_full-color_4k-copy.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FS1",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/cizlveblk4/out/v1/e5c36c41621e4384b80427d87199433a/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=6425ac4c0cdf906fe0cce5cf40dc8933&keyid=d7d78ea2021a29541136bd5dc8352fe7",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL0vsi2FLu2yFwyw1aJX0V1Kcvh7zLNEM9nQ&s",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FS2",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=09453ce820d65fbc675de3185f9e454c&key=98cff9600995fa381c76fdacf3c7edae",
-        "icono": "https://i.postimg.cc/66f3DKxT/fs2.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FOX Sports en español",
-        "uri": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8",
-        "icono": "https://i.postimg.cc/v8tSQ1fQ/fox-sports-en-espanol.png?WORLDTV6"
-      },
-      {
-        "name": " FOX  EN TUBI",
-        "uri": "https://live-manifest.production-public.tubi.io/live/7d0f4aa6-93cf-4480-b8f5-2c13370acb70/playlist.m3u8",
-        "icono": "https://i.postimg.cc/76qvY6yb/fox-en-tubi.png?WORLDTV6"
-      },
-      {
-        "name": "FOX EN TUBI XTRA",
-        "uri": "https://aegis-akamai.tubi.video/c5dacf9a-08c0-4d28-9e76-a26dbc575267/playlist.m3u8",
-        "icono": "https://i.postimg.cc/CLB20DfR/fox-en-tubi-xtra.png?WORLDTV6",
-        "user_agent": "ExoPlayer/10.2.3000 (Linux;Android 16) AndroidXMedia3/1.4.1"
-      },
-      {
         "name": "FOX",
         "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
         "drm_scheme": "clearkey",
@@ -1713,42 +1607,6 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCUo4Idr7rD6IFueJARbXWdd5f7EzttEJ9bQ&s",
         "referer": "https://www.primevideo.com/",
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FOX TV PAGA",
-        "uri": "http://147.78.1.28/xview/fox_tvpay_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=232b1f450f2e37f47fdd5b678a8a546d&keyid=0c39778fe8fb4f9f8574016b3d4ae2ed",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCUo4Idr7rD6IFueJARbXWdd5f7EzttEJ9bQ&s",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FOX+",
-        "uri": "http://147.78.1.28/xview/fox_mas_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=831bfae1e16f4cc2cda5d620e6d1e96a&keyid=51710c9c227a4637991466ece1b3550e",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsg5Mhyv1ic0vowNu8DKcxwKvF0HrFRD2iqQ&s",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FOX",
-        "uri": "https://live1-ott.izzigo.tv/13/out/u/dash/FOX-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=8ec5a5a282fffa597e46a5a066985842&keyid=b8541cb32f0e09630565707ed329d700",
-        "icono": "https://i.postimg.cc/8kR5Hy4g/fox-mx.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "FOX ONE PLUS",
-        "uri": "https://live1-ott.izzigo.tv/14/out/u/dash/FOX-ONE-PLUS-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=a9b9fce5b9cc409d925250484f7dde90&keyid=fa2333198b068c64561263fb7264d74c",
-        "icono": "https://i.postimg.cc/J4sjd5Bs/fox-one-plus.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
       },
       {
         "name": " FOX",
@@ -1802,68 +1660,6 @@
         "user_agent": "Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager"
       },
       {
-        "name": "TELEMUNDO DEPORTES AHORA",
-        "uri": "https://xumo-drct-tda-8hacu.fast.nbcuni.com/live/master.m3u8",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=300b58dfdaf35e8537ce25c39e99aec7&key=6fc107a6f62f39da27b36ff079d7f937",
-        "icono": "https://i.postimg.cc/g2G9ysJV/telemundo-deportes-ahora-now.png?WORLDTV6"
-      },
-      {
-        "name": "TNT",
-        "uri": "http://147.78.1.28/xview/tnt_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=58b6ac8e07d354b178255e03b9d0f819&keyid=52358519f886446d82834a803b36f796",
-        "icono": "https://www.izzigo.tv/images/ch/152/LOGO/m/0",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SPACE",
-        "uri": "http://147.78.1.28/xview/space_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=408a097bb5aaa894c025157a02f94e96&keyid=454da47f9b5046f1b385f84d953f7388",
-        "icono": "https://www.izzigo.tv/images/ch/61/LOGO/m/0",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "CANAL 5 VIX",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=d695093ea3e66d75a4d213a3e2cbf360&key=01be3f645e89a067d2786c295f68dde4",
-        "icono": "https://i.ibb.co/V310Z0q/canal5.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "NU9VE VIX",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/skz7pgjdyp/out/v1/8e7377f4d3154738b7f48baa996b35a5/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=41df11a0be44fd7272538728cec38bc6&keyid=79737d20a3eaa862f8cb77c61cb3b58c",
-        "icono": "https://www.izzigo.tv/images/ch/20/LOGO/m/0",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "LAS ESTRELLAS VIX",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/ep2x5rkrf5/out/v1/4e18b1b6cb5a48e19b5062e782008c4e/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=9850bd2ac5d9089ce920ca127e67aa57&key=8561d5b02983577886cf1f40aed3a8fe",
-        "icono": "https://static.wikia.nocookie.net/logopedia/images/b/b2/LOGO_LAS_ESTRELLAS_2017.svg/revision/latest/scale-to-width-down/50?cb=20170108213622",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "AZTECA 7 ",
-        "uri": "http://147.78.1.28/xview/azteca_7_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=0ab1bc308c773d627f5a511f0fffc0e4&keyid=109e7fcb4970436a9e4628090c208451",
-        "icono": "https://i.ibb.co/8D59DTdP/Azteca72024.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
         "name": "TUDN  VIX",
         "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd",
         "drm_scheme": "clearkey",
@@ -1873,65 +1669,6 @@
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
-        "name": "IMAGEN TV",
-        "uri": "http://147.78.1.28/xview/imagen_tv_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=0ab1bc308c773d627f5a511f0fffc0e4&keyid=109e7fcb4970436a9e4628090c208451",
-        "icono": "https://images.pluto.tv/channels/64e35aff6b1fdb0008ea8441/colorLogoPNG.png?auto=&trim=auto&ixlib=react-9.1.5&h=50&dpr=2&q=50",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "Canal 5 Sky+",
-        "uri": "https://live1-ott.izzigo.tv/7/out/u/dash/CANAL-5-HD-H265/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=ab1e5cc276f81696e41131392290585d&keyid=2764ddb50fbcdfa640e19874116dd529",
-        "icono": "https://i.ibb.co/V310Z0q/canal5.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "NU9VE Nacional Sky+",
-        "uri": "https://live1-ott.izzigo.tv/out/u/dash/CDMX1/NUEVE-RDF-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=a6b62517ca4bb59d9ef0b888616a765a&key=f18c080bac9d074e4a5b641d5767065f",
-        "icono": "https://www.izzigo.tv/images/ch/20/LOGO/m/0",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "Las Estrellas Sky+",
-        "uri": "https://live1-ott.izzigo.tv/out/u/dash/NOG1/LAS-ESTRELLAS-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=a7bbb9361ad0b4d6b1f3e0a665da21c9&keyid=b1c3688c4a105217c61d77672ec44b97",
-        "icono": "https://www.izzigo.tv/images/ch/351/LOGO/m/0",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "Azteca 7 Sky+",
-        "uri": "https://live1-ott.izzigo.tv/out/u/dash/NOG1/AZTECA-7-HD/dash/AZTECA-7-HD.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=2cde091f1e4675c82d65498bd6ba0e65&key=29f2aeb97a908466177c56fc28fe083f",
-        "icono": "https://www.izzigo.tv/images/ch/18/LOGO/m/0",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "TUDN Sky+",
-        "uri": "https://dai.google.com/linear/dash/event/E7BYfKfBR7WihqU5eGBxQQ/manifest.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=ecfec27a0a1ad4004488263c33b51e9f&keyid=010efb17241d2f50c80d3ca5218770f4",
-        "icono": "https://www.izzigo.tv/images/ch/134/LOGO/m/0",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
         "name": "ZONA TUDN",
         "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/mitr07scim/out/v1/4fb1073240a549479fd2f343e6cad4ba/cenc.mpd",
         "drm_scheme": "clearkey",
@@ -1939,104 +1676,6 @@
         "icono": "https://i.ibb.co/WDt6Sc6/zona-tudn.png?WORLDTV6",
         "referer": "https://www.primevideo.com/",
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "GOL CARACOL",
-        "uri": "https://dmbgaz4xf6jyh.cloudfront.net/live-stream-dai/69690cfcce0dc031830e7c1a/c1464dd58d504cd2a3095a1e13adc28c/d97743de3620a865848fff7a9de14dda1bf2409d/session/55534978-da3f-4250-b992-203211b9b068/manifest.mpd?player=698d025b1e7558eea117b4dd&access_token=y7jtZ7w6fwZw4Yy3tvpYbm6iyoa5nS6yBeH8jHAhRJF1V1eZgaIbZk8sHNSPJbmJNcmK3sP4Uyl&uid=8sd3WIQO8unRQwNa1Y1kA72UuPHcAlui&sid=QvundnY4fcIp37ABZUDO9f7omeMimo1N&pid=GrTyoaChQH26EsX8QfF7PSskk2qmbfYU&ref=ditu.caracoltv.com&ext_pb=0&es=dmbgaz4xf6jyh.cloudfront.net&proto=https&pz=us&xr=us-east-2&manifestfilter=video_height:480-1080",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=b6fd90027dac7a94a9461f8b2638cbb4&keyid=1c6bfd8d1cdd4df69ea5fc4dd2f025bb",
-        "icono": "https://platform-static.cdn.mdstrm.com/player/logo/s-live-69690cfcce0dc031830e7c1a.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 16",
-        "uri": "https://live1-ott.izzigo.tv/12/out/u/dash/SKY-SPORTS-16-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=103ae55c7948ca1d159d6743619d26c4&keyid=cb80e1e7d7598eaf98b1dbbe6dc14ee9",
-        "icono": "https://i.postimg.cc/G2YVKzdm/sky-sport-16.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 24",
-        "uri": "https://live1-ott.izzigo.tv/15/out/u/dash/SKY-SPORTS-24-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=d8d5823d92a9ef9306a4cc4bd634b4b4&key=df9fbdaa0ef9e905b75f4692f213af19",
-        "icono": "https://i.postimg.cc/zXq6wnM1/sky-sport-24.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 21",
-        "uri": "https://live1-ott.izzigo.tv/13/out/u/dash/SKY-SPORTS-21-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=99909032389c6ee41c3d2f3ec829f804&key=41fbc575c8ef1cdac1dca990c9a0df9d",
-        "icono": "https://i.postimg.cc/W1yjByM9/sky-sport-21.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 1",
-        "uri": "https://live1-ott.izzigo.tv/13/out/u/dash/SKY-SPORTS-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=335511dfdf0d03bc06f1fdead5870b5a&key=1a022fb33ad3de4d4579b04966551488",
-        "icono": "https://i.postimg.cc/yYv7PxWH/sky-sport.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "Sky Sports F1",
-        "uri": "https://live-atv-cdn.izzigo.tv/12/out/u/dash/F1-HD/F1-HD.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=30a2f0d4408d38aa5968f08a784c37ad&keyid=4817bd58cac334213f024d5d9676bd22",
-        "icono": "https://www.izzigo.tv/images/ch/143/LOGO/m/0",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 80",
-        "uri": "https://live1-ott.izzigo.tv/11/out/u/dash/SKY-LIVE-EVENT-1-HD/SKY-LIVE-EVENT-1-HD.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=efb2b1fd2e3f99dbe0a0f27f0e089467&keyid=34aad5d065a5dc7b2f32e85d59f750fd",
-        "icono": "https://i.postimg.cc/Nf7YBs3z/sky-sport-event-1.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 81",
-        "uri": "https://live1-ott.izzigo.tv/8/out/u/dash/SKY-LIVE-EVENT-2-HD-H265/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=1d220987b13a594b144d1bbb6bedd568&key=b1778e4c2200a3a885957500b13f5335",
-        "icono": "https://i.postimg.cc/6QTNrd8J/sky-sport-event-2.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 83",
-        "uri": "https://live1-ott.izzigo.tv/11/out/u/dash/SKY-LIVE-EVENT-4-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=a931b2e953695ffb0cfd38573e97ba33&key=4ddd99cc4fb168d7f0e20be8a3287100",
-        "icono": "https://i.ibb.co/sJFN5k78/sky-sport-event-4.webp",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "SKY sports 84",
-        "uri": "https://live1-ott.izzigo.tv/12/out/u/dash/SKY-LIVE-EVENT-5-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=6c89e84c52eae0428b7d2c8e887a48ec&key=758a1484f920a0f1aa73e95d5f2be225",
-        "icono": "https://i.ibb.co/6352xxv/sky-sport-event-5.webp",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
       },
       {
         "name": "FIFA+ EN ESPAÑOL",
@@ -2072,119 +1711,12 @@
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
-        "name": "WILLOW TV",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=44e0ad57944a0779be4542cc244133aa&keyid=11111111111111118111000000000000",
-        "uri": "https://lott3-stb-opus.cdn.avp.telus.net/232006003031/vxfmt=dp/manifest.mpd?device_profile=dashvmx",
-        "icono": "https://gn-images-stb-opus.cdn.avp.telus.net/assets/s110532_ld_h15_ab.png?w=50WORLDTV20&h=375",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "WILLOW SPORTS",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=290e09c837da78d5cd961978d390515c&key=b748836c71e6a4ca68ef5b5652db6247",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
-        "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/willow_sports_stacked_logo_full_white.png?ch=width&auto=format%2Ccompress",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FANCODE",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=22a1444b3da18e139191665b3d652835&keyid=1994b1df7dfd2e8a8d7b9bf3fb900285",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "icono": "https://i.postimg.cc/c4tjNV5B/fancode.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FANCODE",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=a00b28caf4ac628e77a553d440c0ddca&keyid=82dfca238e8c4b430a3269db71965db9",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "icono": "https://i.postimg.cc/c4tjNV5B/fancode.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "NBC SPORTS BAY AREA ",
-        "uri": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(csnbay)/master.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=a87dba51bd2dd7f7879730ac2bd4005b&keyid=20b593e9bee43324a8b1d830eaa82d78",
-        "icono": "https://img.nbc.com/files/2024-08/nbcsports-bay-area-logo-color-382x300.png?WORLDTV6"
-      },
-      {
-        "name": "NBC SPORTS BOSTON ",
-        "uri": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(csnnew)/master.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=f06c7f95319c0386b4fc5fa3d58ab504&keyid=0f73521c174532e59711ccb4462ac770",
-        "icono": "https://img.nbc.com/files/2024-08/nbcsports-boston-logo-color-375x300.png?WORLDTV6"
-      },
-      {
-        "name": "NBC SPORTS PHILADELPHIA ",
-        "uri": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(csnphilly)/master.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=638ff7ec62eeee611927f1d6d5baa146&keyid=e07a6dfad8333a388f2a931a743621b9",
-        "icono": "https://img.nbc.com/files/2024-08/nbcsports-philadelphia-logo-color-378x300.png?WORLDTV6"
-      },
-      {
-        "name": "NBC SPORTS PEACOCK",
-        "uri": "https://fsly.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(nbcsportspeacock)/master.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=b31ded0e8a4cad5a36b6be06dae76f28&keyid=00459011b26524a673b0ced54cef0a8b",
-        "icono": "https://i.postimg.cc/sXLGTmh7/nbc-sports-now.png?WORLDTV6",
-        "user_agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
-      },
-      {
-        "name": "TEAM USA",
-        "uri": "https://amg01416-amg01416c4-xumo-us-4165.playouts.now.amagi.tv/playlist.m3u8",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=b31ded0e8a4cad5a36b6be06dae76f28&keyid=00459011b26524a673b0ced54cef0a8b",
-        "icono": "https://i.postimg.cc/QdMngYLm/TEAM-USA.png?WORLDTV6",
-        "user_agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
-      },
-      {
-        "name": "GOLF CHANNEL US ",
-        "uri": "http://23.237.104.106:8080/USA_GOLF/index.m3u8",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=8b70c7f6ee9d3f9d8a76870af90123e9&keyid=4c46e6bfebd1336d9e8003c576de0dfb",
-        "icono": "https://gn-images-stb-opus.cdn.avp.telus.net/assets/s65385_ld_h15_ab.png?w=50WORLDTV2",
-        "user_agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
-      },
-      {
-        "name": "GOLF CHANNEL CA",
-        "uri": "https://lott-web-opus.cdn.avp.telus.net/232006003169/vxfmt=dp/manifest.mpd?device_profile=dashvmx",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=3f9a6a4b15d8e0eba9f6733ce7c066e5&keyid=11111111111111118111000000000000",
-        "icono": "https://gn-images-stb-opus.cdn.avp.telus.net/assets/s65385_ld_h15_ab.png?w=50WORLDTV2",
-        "user_agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
-      },
-      {
-        "name": "GOLF CHANNEL LATIN AMERICA",
-        "uri": "https://paz-live4-ott.izzigo.tv/11/out/u/dash/GOLF-CHANNEL-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=2dff34fba01dd53d0a37dc913bb9ba51&keyid=bd45f6a37a3887044bac88a63e55b70e",
-        "icono": "https://geo.edge.pontiscloud.com:9002/images/224/CH_LOGO/120/120/0/0/6885621707734.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
         "name": "NFL NETWORK",
         "uri": "https://ac-009.live.p7s1video.net/e0e064c8/t_004/ran-nflnetwork-de-hd/cenc-default.mpd",
         "drm_scheme": "clearkey",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=76e376bd25f92bed939435d982f92d3f&keyid=b26a662a10074eb0756404c8e90e765a",
         "icono": "https://www.izzigo.tv/images/ch/142/LOGO/m/0",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "NFL CHANNEL",
-        "uri": "https://c300.play.lura.app/play/v1/live/ZHx8AbT0xVvm1el0epd7vw/master.m3u8?ts=1668459044045&app=Mp8DA1vKVAoO4yHJ0QFZ3w&exp=2299179044&auth=8HJTwR6prnzFjGE2Ki_8pfvwxMRvWtSwRm3R54TN3_w&PlatformChild=%5BPLATFORM_CHILD%5D&usprivacy=1YNN&coppa=0&autoplay=auto&videomute=0&encoder=DC1-XUMO&fwDid=276481e8-ea7f-4a39-af32-1b3aaee95687&tmsid=121705&palnonce=&rdid=276481e8-ea7f-4a39-af32-1b3aaee95687&islat=0&atts=&attmas=&idfv=&screenw=1920&screenh=1080&title=%5Bcontent_title%5D",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=002007110c69a23803173b50eab05f23&key=590d6e8f4ca81319f9bb29104f571990",
-        "icono": "https://i.postimg.cc/prp6YxDk/nfl-channel.png?WORLDTV6",
-        "user_agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
       },
       {
         "name": "NBA TV",
@@ -2199,11 +1731,6 @@
         "icono": "https://i.postimg.cc/sxS6cbXP/nba.png?WORLDTV6",
         "referer": "https://www.primevideo.com/",
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "NBA Channel",
-        "uri": "https://amg00556-nbafastchannel-xumo.amagi.tv/playlist.m3u8",
-        "icono": "https://i.postimg.cc/MpF93htY/nba-channel.png?WORLDTV6"
       },
       {
         "name": "AYM SPORTS",
@@ -2248,187 +1775,10 @@
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
-        "name": "Béisbol Latino TV",
-        "uri": "https://live1-ott.izzigo.tv/14/out/u/dash/BEISBOL-LATINO-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=5dbf14888bd99a7b01a3c9b0386c29ed&key=1ee5f6042b292cfb366e5b2ec27ecf22",
-        "icono": "https://i.postimg.cc/sxvRGbKM/beisbol-latino.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "Hi Sports",
-        "uri": "https://live1-ott.izzigo.tv/12/out/u/dash/HI-SPORTS-SD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=f2966ad533e52a19c3ded1c7b9e40370&key=2e0bb20e3edb3ce7fc0d616b3ff28748",
-        "icono": "https://i.postimg.cc/nhxDp91D/hi-sports.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "ITV Deportes AYM SPORTS 3",
-        "uri": "https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=4d05c520c40e5e40ddbbda041d1e2811&key=f7e248dc1d326f172c621895c90338a0",
-        "icono": "https://i.postimg.cc/Pr8hcbyv/itv-deportes.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "CombaTV AYM SPORTS 5",
-        "uri": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4609",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=d82fc67b0ad0eac6a3f5cadc6e515796&key=c9bb81474744fd82c379427312895636",
-        "icono": "https://i.postimg.cc/QdQDNXRt/comba-tv.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "Combate Global",
-        "uri": "https://d7xd1azn9o8z7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ojgeak92rsjd6/server/distrib/9ZyB2flX4brcEQ21Z/zuvPJYoOOdEMDNF2j2mvmg.u11pIHHxg4zn_J5_7NMwCvbxoAihWCJsSeWRKxhEKeoFgynWSWKVB3Jj4tTtIZWWQ272IxV1AVA7236Re_eo71eLBAnnv995vJFbZyuYPqzfE2ZlogsREQAyD12lJ_hIe5q8XoCVuB_N9PsQoRC8ZnvXlinL9_n36omWaAp4VD80AO1xTq9WXHFFvT0__3yBgz86cJg3ih5hjJHM2wsDWw/manifest.m3u8",
-        "icono": "https://i.postimg.cc/L4CSKz5S/combate-global.png?WORLDTV6"
-      },
-      {
-        "name": "AYM SPORTS 6",
-        "uri": "https://live1-ott.izzigo.tv/12/out/u/dash/AYM-SPORTS-6-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=3ef6b0202e6251c072da34644a22f2ed&keyid=631a52dca90f831983db77ddb86aec94",
-        "icono": "https://images-ott.izzigo.tv/images/repository/890/20081890-LOGO-m.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "AYM SPORTS 5",
-        "uri": "https://live1-ott.izzigo.tv/15/out/u/dash/AYM-SPORTS-5-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=77ef8ba23c6fd23c1b568d6afc8fe7f3&keyid=a9e233ab2b79206ab831b008736f96b4",
-        "icono": "https://images-ott.izzigo.tv/images/repository/887/20081887-LOGO-m.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "AYM SPORTS 4",
-        "uri": "https://live1-ott.izzigo.tv/11/out/u/dash/AYM-SPORTS-4-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=5096081eab55c6bb8dbcb9b4d514b866&keyid=461471403f806418a36742f8179ca701",
-        "icono": "https://images-ott.izzigo.tv/images/repository/886/20081886-LOGO-m.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "AYM SPORTS 3",
-        "uri": "https://live1-ott.izzigo.tv/11/out/u/dash/AYM-SPORTS-3-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=f03d7f595513c365172eec0ce608836f&keyid=6a3dfcc8a17f703b0ba77840adcd40a6",
-        "icono": "https://images-ott.izzigo.tv/images/repository/888/20081888-LOGO-m.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "AYM SPORTS 2",
-        "uri": "https://live1-ott.izzigo.tv/14/out/u/dash/AYM-SPORTS-2-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=dff3f31ae78f6728c1d733d1967177df&keyid=5f4100d140b59b7b5a21810984b34cf6",
-        "icono": "https://images-ott.izzigo.tv/images/repository/889/20081889-LOGO-m.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "AYM SPORTS",
-        "uri": "https://live1-ott.izzigo.tv/14/out/u/dash/AYM-SPORTS-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=035534fb535e0e30b27d2b46924f84a0&keyid=2fbb472e6bf667907bba5972570ba939",
-        "icono": "https://images-ott.izzigo.tv/images/repository/885/20081885-LOGO-m.png?WORLDTV6",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "AZTECA DEPORTES NETWORK",
-        "uri": "http://147.78.1.28/xview/azteca_deportes_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=232b1f450f2e37f47fdd5b678a8a546d&keyid=0c39778fe8fb4f9f8574016b3d4ae2ed",
-        "icono": "https://i.ibb.co/pLzvPJ3/aztecadeportes.png?WORLDTV6"
-      },
-      {
         "name": "AZTECA DEPORTES NETWORK ",
         "uri": "https://lilac29.pontiscloud.com/api/stream/CLI-1792597083798/aztecadeportes/index.m3u8",
         "icono": "https://i.ibb.co/pLzvPJ3/aztecadeportes.png?WORLDTV6",
         "user_agent": "Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager"
-      },
-      {
-        "name": "AZTECA DEPORTES NETWORK 2",
-        "uri": "https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8",
-        "icono": "https://i.ibb.co/pLzvPJ3/aztecadeportes.png?WORLDTV6"
-      },
-      {
-        "name": "AZTECA DEPORTES NETWORK 3",
-        "uri": "https://azt-dep.otteravision.com/azt/dep/dep.m3u8",
-        "icono": "https://i.ibb.co/pLzvPJ3/aztecadeportes.png?WORLDTV6"
-      },
-      {
-        "name": "NITRO",
-        "uri": "https://tubi.apollo.adrise.io/live/azteca-deportes-network-fs5wxz.m3u8",
-        "icono": "https://platform-static.cdn.mdstrm.com/player/logo/s-live-6994be4d5caab0723aaab37c.png?WORLDTV6"
-      },
-      {
-        "name": "Adrenalina Sports Network",
-        "uri": "https://live1-ott.izzigo.tv/11/out/u/dash/ADRENALINA-HD/default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=f9a240cea75f585add8405375ad1d787&keyid=6de0a66b528401c0378c559712f74643",
-        "icono": "https://i.postimg.cc/3x24hrK1/adrenalina-sports.webp",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "Lucha Plus",
-        "uri": "https://live-manifest.production-public.tubi.io/live/6436b853-530a-42e3-bd7f-20776e7e2e0b/playlist.m3u8",
-        "icono": "https://canvas-lb.tubitv.com/opts/9Z1QnAP6tQoUFA==/730f7dae-9bb8-4c17-8144-d47df922b9b9/CHgQeDoFMS4xLjlAAQ=="
-      },
-      {
-        "name": "TVC DEPORTES",
-        "uri": "http://147.78.1.28/xview/tvc_deportes_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=58b6ac8e07d354b178255e03b9d0f819&keyid=52358519f886446d82834a803b36f796",
-        "icono": "https://static.wikia.nocookie.net/logopedia/images/7/7c/TVC_Deportes.png/revision/latest?cb=20151111050623",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "TVC DEPORTES 2",
-        "uri": "http://147.78.1.28/xview/tvc_deportes_2_hd.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=0ab1bc308c773d627f5a511f0fffc0e4&keyid=109e7fcb4970436a9e4628090c208451",
-        "icono": "https://static.wikia.nocookie.net/logopedia/images/7/7b/TVC_Deportes_2_%282015-%29.png/revision/latest?cb=20151111050730",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "T2 LIVE TENNIS",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=59f50679c9e60963bd0cb6640992aaaa&key=8685817c4d31f322e08940feeae2855a",
-        "icono": "https://i.ibb.co/m8rwcJy/T2-live-tennis.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "Tennis Channel MX",
-        "uri": "https://live1-ott.izzigo.tv/11/out/u/dash/TENNIS-CHANNEL-HD/TENNIS-CHANNEL-HD.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=9c6ab81548720ef33ea73a4b6c8274b5&keyid=aa402a0dd205802a933df2e40c1d77f2",
-        "icono": "https://i.postimg.cc/K8p0yqv8/tenis-mx.webp",
-        "origin": "https://www.izzigo.tv",
-        "referer": "https://www.izzigo.tv/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
       },
       {
         "name": "Tennis Channel ",
@@ -2439,27 +1789,6 @@
         "name": "Tennis Channel US",
         "uri": "http://23.237.104.106:8080/USA_TENNIS/index.m3u8",
         "icono": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2600001ME_20230809T053838SQUARE.png_20230809053839.png?WORLDTV6"
-      },
-      {
-        "name": "MLB",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/dn9i986kds/out/v1/791537303c344634994de4d4407f44b6/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=ee5d12187eeb1425a158c206d5871c4a&key=534f8173db1aa31b05c98f92c0290b3d",
-        "icono": "https://i.postimg.cc/RZmZWtYp/MLB.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "NHL",
-        "uri": "https://live-manifest.production-public.tubi.io/live/2cfb4368-6c7e-4075-bc1f-69f7141a8012/playlist.m3u8",
-        "icono": "https://i.postimg.cc/L6GrDqQP/nhl.png?WORLDTV6",
-        "user_agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
-      },
-      {
-        "name": "MSG NETWORKS",
-        "uri": "http://23.237.104.106:8080/USA_MSG/index.m3u8",
-        "icono": "https://i.postimg.cc/ZqCQtvgn/msg.png?WORLDTV6",
-        "user_agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
       },
       {
         "name": "SportsNet 360",
@@ -2504,16 +1833,6 @@
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
-        "name": "TNT US",
-        "uri": "http://stream.cammonitorplus.net/9849763/index.m3u8",
-        "icono": "https://www.izzigo.tv/images/ch/152/LOGO/m/0"
-      },
-      {
-        "name": "TRUTV",
-        "uri": "http://23.237.104.106:8080/USA_TRUTV/index.m3u8",
-        "icono": "https://www.izzigo.tv/images/ch/87/LOGO/m/0"
-      },
-      {
         "name": "YES NETWORK",
         "uri": "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8",
         "icono": "https://i.postimg.cc/0yZYtb9f/yes-network-us.png?WORLDTV6"
@@ -2546,35 +1865,10 @@
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
-        "name": "CTV Ontario",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/72sjo8hygl/out/v1/3079be34d72a4985852d299a02406a0c/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=014f0116154f5bf0050e03a6b0a23157&keyid=d185684e2330de5bea436daa094a5e86",
-        "icono": "https://gn-images-stb-opus.cdn.avp.telus.net/assets/s62890_ld_h15_aa.png?w=50WORLDTV2?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
         "name": "DAZN TV ",
         "uri": "https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8",
         "icono": "https://images.pluto.tv/channels/647f07e74cfc2c0008a2e557/thumbnail.jpg?auto=&ixlib=react-9.1.5&w=25&h=124&dpr=2&q=50",
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "SPOTV",
-        "uri": "https://global-cdn1.visionplus.id/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=17462a74739ae0d9855705ffc2c0e1b5&keyid=3197f7f5086c4315af2b7a94bc9201cb",
-        "icono": "https://i.postimg.cc/pT3R00Pw/spotv.png?WORLDTV6",
-        "user_agent": "VisualOn OSMP+ Player(Linux;Android)"
-      },
-      {
-        "name": "SPOTV2",
-        "uri": "https://global-cdn2.visionplus.id/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=671e24fd8d234c7f38d85055815f902a&keyid=1539f043249e413d91906036f305831e",
-        "icono": "https://i.postimg.cc/gjcqTK4K/spotv2.png?WORLDTV6",
-        "user_agent": "VisualOn OSMP+ Player(Linux;Android)"
       },
       {
         "name": "beIN SPORTS CA",
@@ -2606,46 +1900,6 @@
         "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
       },
       {
-        "name": "beIN SPORTS 3 AU",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=7995c724a13748ed970840a8ab5bb9b3&key=67bdaf1e2175b9ff682fcdf0e2354b1e",
-        "icono": "https://i.postimg.cc/9fjtjh2F/be-IN-SPORTS3-ENGLISH-Digital-Mono.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
-      },
-      {
-        "name": "SOCCER CHANNEL",
-        "uri": "https://global-cdn3.visionplus.id/out/v1/63c0da12bb4d48afbaf053f51dff2353/index.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=67377b8d429603f8bf30c161bda269e5&keyid=4035323a7fe64767ab8f3345ed9b93be",
-        "icono": "https://static.wikia.nocookie.net/logopedia/images/6/6a/SoccerChannel2020.png/revision/latest?cb=20220810085741",
-        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
-      },
-      {
-        "name": "SPORTSTARS",
-        "uri": "https://global-cdn2.visionplus.id/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=4e9d7954c2ff46759289da4fc9f018ea&keyid=39c4dc6704cf4ceea2fd4863b88d8a7d",
-        "icono": "https://i.postimg.cc/9fjtjh2F/be-IN-SPORTS3-ENGLISH-Digital-Mono.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
-      },
-      {
-        "name": "SPORTSTARS 2",
-        "uri": "https://global-cdn1.visionplus.id/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=08aec548a851ba64b7172ae7f05cb91c&keyid=911e72adf36946afbdbb4f80782a8394",
-        "icono": "https://i.postimg.cc/9fjtjh2F/be-IN-SPORTS3-ENGLISH-Digital-Mono.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
-      },
-      {
-        "name": "SPORTSTARS 3",
-        "uri": "https://global-cdn3.visionplus.id/out/v1/6f5596513af749c19d0bcdac013dda3c/index.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=100b6c20940f779a4589152b57d2dacb&keyid=eb676abbcb345e96bbcf616630f1a3da",
-        "icono": "https://i.postimg.cc/9fjtjh2F/be-IN-SPORTS3-ENGLISH-Digital-Mono.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
-      },
-      {
         "name": "BIG NETWORK",
         "uri": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
         "icono": "https://i.postimg.cc/PxX0gLD5/big-ten-network-us.png?WORLDTV6",
@@ -2668,11 +1922,6 @@
         "uri": "https://8b35224b42fd4ae797ea4d8b205f8368.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-VIDAA/957/vidaa/hls/master/playlist.m3u8?ads.ifa=IFA&ads.ifa_type=IFA_TYPE&ads.device_type=DEVICE_TYPE&ads.brand_name=BRAND_NAME&ads.device_country=DEVICE_COUNTRY&ads.device_osv=DEVICE_OSV&ads.device_language=DEVICE_LANGUAGE&ads.dnt=DNT&ads.gdpr=GDPR&ads.gdpr_consent=GDPR_CONSENT&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ad.vpi=VPI&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.vidaa_ads_param=1199898630",
         "icono": "https://media.tvup.cloud/canales/color_lg_5c4352438c3e78047f57c408.png?WORLDTV6",
         "user_agent": "NitroX/1.24.1-1 (Xiaomi 2510DRK44C; Android 16; mobile; release)"
-      },
-      {
-        "name": "Red Bull TV",
-        "uri": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
-        "icono": "https://media.tvup.cloud/canales/color_lg_5c4352438c3e78047f57c408.png?WORLDTV6"
       },
       {
         "name": "RALLY TV",
@@ -2724,35 +1973,9 @@
         "icono": "https://i.postimg.cc/L4CSKz5S/combate-global.png?WORLDTV6"
       },
       {
-        "name": "FIGHT SPORTS",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=6169dd042bb5e59d709272b614011bbb&keyid=aa00f320f06247dcaf8e3cea1fb07f44",
-        "uri": "https://global-cdn2.visionplus.id/out/v1/73b7057c72da4615888a11b02a6cbb3c/index.mpd",
-        "icono": "https://tva.onscreenasia.com/wp-content/uploads/2018/08/TVA-29-August-6.png?WORLDTV6",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
         "name": "FUBO SPORTS",
         "uri": "https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8",
         "icono": "https://i.ibb.co/Kcv1mhYZ/fubo-sports23-m-1.png?WORLDTV6",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FUBO SPORTS",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=dc69b6159a0f9f0a4e03b3ff91cbacd5&key=d0dcbcd7723bc40df0bf34c9c092d51f",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/3b7qwiqzk3/out/v1/9f14895badca43e6a716db021dcd0c31/cenc.mpd",
-        "icono": "https://i.ibb.co/Kcv1mhYZ/fubo-sports23-m-1.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
-        "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-      },
-      {
-        "name": "FUBO SPORTS",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=3dcfbec0e7146928baa55210bf2cb62f&key=bc85f74f815d9be5ae1dd6defaa05135",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/uiffe4jhf0/out/v1/3534efafca8c4815adbb4d2e9a1fe003/cenc.mpd",
-        "icono": "https://i.ibb.co/Kcv1mhYZ/fubo-sports23-m-1.png?WORLDTV6",
-        "referer": "https://www.primevideo.com/",
         "user_agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
       },
       {
@@ -2770,31 +1993,10 @@
         "icono": "https://i.ibb.co/pfHxtNN/scooore.png?WORLDTV6"
       },
       {
-        "name": "SPORTDIGITAL FREE",
-        "uri": "https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/1ee22da8-818e-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=AT&vendor=samsung&ads:app_domain=%7BAPP_DOMAIN%7D&ads:app_name=%7BAPP_NAME%7D&coppa=1&ads:tcf=%7BTC_STRING%7D",
-        "icono": "https://i.ibb.co/XX6rKD0/sdf.png?WORLDTV6"
-      },
-      {
-        "name": "RAI SPORT",
-        "uri": "https://viamotionhsi.netplus.ch/live/eds/raisport1/browser-dash/raisport1.mpd",
-        "icono": "https://i.postimg.cc/3x8wQd0S/rai-sport.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-      },
-      {
         "name": "LA CHAINE L'ÉQUIPE",
         "uri": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
         "icono": "https://i.postimg.cc/CKH8m6VZ/la-chaine-lequipe.png?WORLDTV6",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-      },
-      {
-        "name": "EUROSPORT 2K",
-        "uri": "https://dash2.antik.sk/live/esp_4k_atk/playlist.m3u8",
-        "drm_scheme": "widevine",
-        "drm_license_uri": "https://drm.antik.sk/widevine/key",
-        "icono": "https://i.postimg.cc/43qK7w7x/EUROSPORT1.png?WORLDTV6",
-        "origin": "https://webtv.sk",
-        "referer": "https://webtv.sk/",
-        "user_agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2"
       },
       {
         "name": "EUROSPORT 1 ITALIA",
@@ -2811,34 +2013,6 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=a8d895925ccabb044a2c9fa636a764f3&keyid=9ada9d51e521ee51230960ef875b6f42",
         "icono": "https://i.postimg.cc/q7PRMRSt/EUROSPORT2.png?WORLDTV6",
         "user_agent": "Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager"
-      },
-      {
-        "name": "EUROSPORT DEUTSCHLAND",
-        "uri": "https://fl-009.live.p7s1video.net/7db15d2f/t_009/eurosport1-de/cenc-default.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=77ed6dbea21629dcca92f2956c6b6628&keyid=afbb1ea03504f4be0f982a65b3f63c25",
-        "icono": "https://i.postimg.cc/43qK7w7x/EUROSPORT1.png?WORLDTV6",
-        "user_agent": "Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager"
-      },
-      {
-        "name": "EUROSPORT 1",
-        "uri": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
-        "drm_scheme": "widevine",
-        "drm_license_uri": "https://drm.antik.sk/widevine/key",
-        "icono": "https://i.postimg.cc/43qK7w7x/EUROSPORT1.png?WORLDTV6",
-        "origin": "https://webtv.sk",
-        "referer": "https://webtv.sk/",
-        "user_agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2"
-      },
-      {
-        "name": "EUROSPORT 2",
-        "uri": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd",
-        "drm_scheme": "widevine",
-        "drm_license_uri": "https://drm.antik.sk/widevine/key",
-        "icono": "https://i.postimg.cc/q7PRMRSt/EUROSPORT2.png?WORLDTV6",
-        "origin": "https://webtv.sk",
-        "referer": "https://webtv.sk/",
-        "user_agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2"
       },
       {
         "name": "MBC Shahid | Sports 1",
