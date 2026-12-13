@@ -65,6 +65,91 @@
     ]
   },
   "#2": {
+    "name": "🇵🇾PARAGUAY SOLO ESTABLE FULL",
+    "samples": [
+      {
+        "name": "TELEFUTURO HD FULL",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQzBVVZmBcB2jlD059wFh-50U0EItgaaOCKZbIS9OObw&s=10",
+        "url": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion"
+      },
+      {
+        "name": "NPY HD FULL",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC_IFq9z6Hl5m-KcbzypoNjB6_yEWSLJbs15n5wviD8g&s=10",
+        "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion"
+      },
+      {
+        "name": "TRECE PY HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_sRwzfaHIdAAxXbLdPcybG5UjDsp-Napfl08LyDi_xQ&s",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8?hls"
+      },
+      {
+        "name": "UNICANAL HD FULL",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlqD18Q5oifwmxjxQqaeKrh_hin-5rw2H4OdY5Jvfzhw&s=10",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8?hls"
+      },
+      {
+        "name": "MEGA TV HD FULL ",
+        "image": "https://i.ibb.co/hfFmYXz/WW.jpg",
+        "url": "https://www.desde-paraguay.com/mega.m3u8"
+      },
+      {
+        "name": "PARAGUAY TV HD FULL",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0KeH_DRcDH-my7B90GpKy2o_pg0yhVCwnC-AfTgKPOg&s=10",
+        "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8"
+      },
+      {
+        "name": "SUR TV HD FULL ",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sur_TV_Itap%C3%BAa_logo_2022.png",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1596.m3u8?hls"
+      },
+      {
+        "name": "PARAVISION HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGTJzabsJAUuhDCbuI29MWqkFIR79tVlzdx9PZYaJWpQ&s=10",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8?hls"
+      },
+      {
+        "name": "GEN HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj1Aqazl7Iw_OhKB0P3dtx-rrDW2VxujCdVMraLOOU-w&s",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1847.m3u8?hls"
+      },
+      {
+        "name": "LATELE  HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAz0cxsQUmQGs2KjZLCHlSjwSx1yu27akPMK6EckTvDg&s",
+        "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion"
+      },
+      {
+        "name": "ÑANDUTI TV HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAz0cxsQUmQGs2KjZLCHlSjwSx1yu27akPMK6EckTvDg&s",
+        "url": "https://copaco.desdeparaguay.net/nandutitv/nandutitv_baja/playlist.m3u8"
+      },
+      {
+        "name": "ABC TV HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF35j1nXTZzbs8qJvacCkn8-ZVQ15NPaxQTi_75Bac7g&s",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8?hls"
+      },
+      {
+        "name": "ROCK AND POP HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2RKsZTqhcou4ity4G2_4D1tn-8Il9dX37giQAogqjVw&s",
+        "url": "https://rds3gen.desdeparaguay.net/rockandpoptv/rockandpoptv_baja/playlist.m3u8"
+      },
+      {
+        "name": "E40 HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuXi3rGXH7d3DEgu3yQlzEpDm0kgLR7sJ7MKBNIiGEuA&s",
+        "url": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion"
+      },
+      {
+        "name": "C9N HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8dSAMreMjiDmB7w4eRm5FoAV7jqKtG8KcF8NNrbTLLg&s",
+        "url": "https://d3gucni34mngr4.cloudfront.net/0_3/index.m3u8"
+      },
+      {
+        "name": "SNT HD FULL ",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8dSAMreMjiDmB7w4eRm5FoAV7jqKtG8KcF8NNrbTLLg&s",
+        "url": "https://d1vvmx3cm628xj.cloudfront.net/0_3/index.m3u8"
+      }
+    ]
+  },
+  "#3": {
     "name": "🇵🇾 PARAGUAY GLOBAL",
     "samples": [
       {
@@ -459,7 +544,7 @@
       }
     ]
   },
-  "#3": {
+  "#4": {
     "name": "🇵🇾PARAGUAY INTERIOR",
     "samples": [
       {
@@ -619,7 +704,7 @@
       }
     ]
   },
-  "#4": {
+  "#5": {
     "name": "🇦🇷ARGENTINA GLOBAL",
     "samples": [
       {
@@ -849,7 +934,7 @@
       }
     ]
   },
-  "#5": {
+  "#6": {
     "name": "⚽ DEPORTES GLOBAL",
     "samples": [
       {
@@ -1244,7 +1329,7 @@
       }
     ]
   },
-  "#6": {
+  "#7": {
     "name": "⚽ PACK DSPORTS FULL",
     "samples": [
       {
@@ -1270,7 +1355,7 @@
       }
     ]
   },
-  "#7": {
+  "#8": {
     "name": "⚽ DEPORTES BRASIL PREMIUM ",
     "samples": [
       {
@@ -1366,7 +1451,7 @@
       }
     ]
   },
-  "#8": {
+  "#9": {
     "name": "⚽ DEPORTES VARIADOS FULL",
     "samples": [
       {
@@ -2061,7 +2146,7 @@
       }
     ]
   },
-  "#9": {
+  "#10": {
     "name": "🇧🇷CANALES DE BRASIL",
     "samples": [
       {
@@ -2135,7 +2220,7 @@
       }
     ]
   },
-  "#10": {
+  "#11": {
     "name": "🇪🇸 TV ESPAÑA ",
     "samples": [
       {
@@ -3072,7 +3157,7 @@
       }
     ]
   },
-  "#11": {
+  "#12": {
     "name": "🎬 PACK HBO FULL",
     "samples": [
       {
@@ -3197,7 +3282,7 @@
       }
     ]
   },
-  "#12": {
+  "#13": {
     "name": "🎬 CINE Y SERIES",
     "samples": [
       {
@@ -3607,7 +3692,7 @@
       }
     ]
   },
-  "#13": {
+  "#14": {
     "name": "🎬 PACK UNIVERSAL",
     "samples": [
       {
@@ -3687,7 +3772,7 @@
       }
     ]
   },
-  "#14": {
+  "#15": {
     "name": "🎬 SONY CINEMAS FULL",
     "samples": [
       {
@@ -3712,7 +3797,7 @@
       }
     ]
   },
-  "#15": {
+  "#16": {
     "name": "🎬 RUNTIME FULL",
     "samples": [
       {
@@ -3777,7 +3862,7 @@
       }
     ]
   },
-  "#16": {
+  "#17": {
     "name": "🎬 FREE TV FULL",
     "samples": [
       {
@@ -3822,7 +3907,7 @@
       }
     ]
   },
-  "#17": {
+  "#18": {
     "name": "🎃 ESPECIAL HALLOWEEN FULL",
     "samples": [
       {
@@ -3842,7 +3927,7 @@
       }
     ]
   },
-  "#18": {
+  "#19": {
     "name": "🍿 PLUTO TV FULL",
     "samples": [
       {
@@ -4872,7 +4957,7 @@
       }
     ]
   },
-  "#19": {
+  "#20": {
     "name": "🧸 INFANTILES",
     "samples": [
       {
@@ -5072,7 +5157,7 @@
       }
     ]
   },
-  "#20": {
+  "#21": {
     "name": "🌍 DOCUMENTALES Y CULTURALES",
     "samples": [
       {
@@ -5377,7 +5462,7 @@
       }
     ]
   },
-  "#21": {
+  "#22": {
     "name": "❤️ NOVELAS Y ENTRETENIMIENTO",
     "samples": [
       {
@@ -5457,7 +5542,7 @@
       }
     ]
   },
-  "#22": {
+  "#23": {
     "name": "🙏 RELIGIOSOS",
     "samples": [
       {
@@ -5504,1162 +5589,1162 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "ok"
-      }
-    ]
-  },
-  "#22": {
-    "name": "🙏 RELIGIOSOS",
-    "samples": [
-      {
-        "number": 80,
-        "name": "EWTN",
-        "callSign": "EWTN",
-        "id": "lMNtmsIs9OfsJ-ZxIG92zA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/lMNtmsIs9OfsJ-ZxIG92zA?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
-        "key": "5c535a3ea83cce6c38a8af04a0760789:1a15d611780ac05139d7322e01096d44",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 81,
-        "name": "CANAL LUZ",
-        "callSign": "CANAL LUZ",
-        "id": "skR_HWeVKregO8eFKeplew",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/skR_HWeVKregO8eFKeplew?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/CANAL_LUZ/SA_Live_dash_enc/CANAL_LUZ.mpd",
-        "key": "10a8ee790a2db7be6705933bd0757d57:610abdabea96d111bbce6beaaa470782",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 82,
-        "name": "DAYSTAR",
-        "callSign": "DAYSTAR",
-        "id": "FFhFxULf0K51e_tXUuG-Ew",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/FFhFxULf0K51e_tXUuG-Ew?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/Daystar/SA_Live_dash_enc/Daystar.mpd",
-        "key": "80713dc775639c89db2dcbffeff2358d:e3fef4df1c74d010a5e021297e5bbf46",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      }
-    ]
-  },
-  "#23": {
-    "name": "🎵 MÚSICA",
-    "samples": [
-      {
-        "number": 500,
-        "name": "HEI NOW",
-        "callSign": "HEINOW",
-        "id": "25SamQ6G7oXYC9JA6suG1Q",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/25SamQ6G7oXYC9JA6suG1Q?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c4eds/HEI_NOW/SA_Live_dash_enc/HEI_NOW.mpd",
-        "key": "c0d244daa9dc6f4ee4ce22d500c1eddb:abb2d1767b1114c981a0666ad5913c19",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 501,
-        "name": "QUIERO HD",
-        "callSign": "QUIERO",
-        "id": "pWSGmQ4yaCOlkok_QtzNWQ",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/pWSGmQ4yaCOlkok_QtzNWQ?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/Quiero_HD/SA_Live_dash_enc/Quiero_HD.mpd",
-        "key": "b650f8342cb564426d68304411bbfe8b:91c659df1f76ccc54ccd865517824e34",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 502,
-        "name": "MTV HD",
-        "callSign": "MTV",
-        "id": "n04YtKT8WwRPjAfxJC6FTA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/n04YtKT8WwRPjAfxJC6FTA?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/MTV_HD/SA_Live_dash_enc/MTV_HD.mpd",
-        "key": "bbb2956cf5963fb1ae243998ad2722f2:27f1f7ef07abe59d54be2bce4c9a1bc2",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 511,
-        "name": "HTV",
-        "callSign": "HTV",
-        "id": "Unbb9QNr6O9YHLpAaTWiqA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Unbb9QNr6O9YHLpAaTWiqA?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/HTV/SA_Live_dash_enc/HTV.mpd",
-        "key": "3d29ee7a67ff04156c6cb56b90cb5d0e:95139c5421574247ced3d0a10d3bbe12",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 512,
-        "name": "ALLEGRO HD",
-        "callSign": "ALLEGRO",
-        "id": "Mpn70pqyaDdZN60vclCdHw",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Mpn70pqyaDdZN60vclCdHw?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/AllegroHD/SA_Live_dash_enc/AllegroHD.mpd",
-        "key": "048295f82090bff12841e5bfedc9b767:fa591524a3b90a3aaf633aae2a14abe7",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "name": "MTV Biggest Pop",
-        "image": "https://images.pluto.tv/channels/6047fabfce6e8e00070bcc9f/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
-      },
-      {
-        "name": "MTV Spankin' New",
-        "image": "https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
-      },
-      {
-        "name": "MTV Flow Latino",
-        "image": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
-      },
-      {
-        "name": "MTV CLASSICS",
-        "image": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
-      },
-      {
-        "name": "MTV ROCKS",
-        "image": "https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8"
-      },
-      {
-        "name": "STINGRAY TIKTOK RADIO",
-        "image": "https://images.pluto.tv/channels/63dac1b78795f300086d5ca6/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-63dac1b78795f300086d5ca6.m3u8"
-      },
-      {
-        "name": "CONCERT CHANNEL",
-        "image": "https://images.pluto.tv/channels/6868152657543d1f8be4ece3/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8"
-      },
-      {
-        "name": "MUSIC BOX HITS",
-        "image": "https://musicboxhits.com/music_box_hits_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX DANCE",
-        "image": "https://musicboxdance.com/music_box_dance_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX CLASSIC",
-        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX SEXY",
-        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "Holidayscapes",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
-        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
-      },
-      {
-        "name": "Conciertos Por Stingray",
-        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
-      },
-      {
-        "name": "Stingray Qello Concerts",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Classic Rock",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "MUSIC BOX HITS",
-        "image": "https://musicboxhits.com/music_box_hits_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX DANCE",
-        "image": "https://musicboxdance.com/music_box_dance_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX CLASSIC",
-        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX SEXY",
-        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "Holidayscapes",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
-        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
-      },
-      {
-        "name": "Conciertos Por Stingray",
-        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
-      },
-      {
-        "name": "Stingray Qello Concerts",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Classic Rock",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Classica",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Stingray_Classica_Logo_10.2019.svg/3840px-Stingray_Classica_Logo_10.2019.svg.png",
-        "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray CMusic",
-        "image": "https://i.imgur.com/3UppN5P.png",
-        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray DJAZZ",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500025GS_20240826T191202SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Movie Music",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700003DP_20260421T141750SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Easy Listening",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500011J3_20260421T143139SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Flashback 70s",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500008IJ_20260421T143136SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Hit List",
-        "image": "https://i.imgur.com/lgpIwId.png",
-        "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Holiday Hits",
-        "image": "https://i.imgur.com/4xVVKH8.png",
-        "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Hot Country",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Karaoke Por Stingray",
-        "image": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8"
-      },
-      {
-        "name": "Stingray Karaoke US",
-        "image": "https://i.imgur.com/9TLTLS3.png",
-        "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Hip Hop",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500010MT_20260421T141910SQUARE.png",
-        "url": "https://jmp2.uk/stvp-USBD3500010MT"
-      },
-      {
-        "name": "Stingray Euro Hits",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700002UF_20260421T143051SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Soft Hits",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700007GV_20260421T143101SQUARE.png",
-        "url": "https://jmp2.uk/stvp-US4700007GV"
-      },
-      {
-        "name": "Stingray Jukebox Oldies",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700006XL_20260421T143057SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Country Greats",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700005EA_20260421T143054SQUARE.png",
-        "url": "https://jmp2.uk/stvp-US4700005EA"
-      },
-      {
-        "name": "Stingray Hot Country",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
-        "url": "https://jmp2.uk/stvp-USBD3300021KV"
-      },
-      {
-        "name": "Stingray Greatest Hits",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500022DN_20251230T035623SQUARE.png",
-        "url": "https://jmp2.uk/stvp-USBD3500022DN"
-      },
-      {
-        "name": "Stingray Naturescape",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508705A_20250630T232500SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Nothin' But 90s",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000149S_20260421T143145SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Pop Adult",
-        "image": "https://i.imgur.com/H2ugC9L.png",
-        "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Remember the 80s",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300022QK_20260421T143132SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Rock Alternative",
-        "image": "https://i.imgur.com/mt8ulVX.png",
-        "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Romance Latino",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500017CE_20260421T141914SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Smooth Jazz",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000128A_20260421T143142SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Soul Storm",
-        "image": "https://i.imgur.com/dU1KC3f.png",
-        "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray The Spa",
-        "image": "https://i.imgur.com/ywAN923.png",
-        "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Today's KPOP",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500016NH_20250630T232451SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Today's Latin Pop",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500009Y3_20260421T141859SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Urban Beat",
-        "image": "https://i.imgur.com/Os3kRRP.png",
-        "url": "https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray iConcerts",
-        "image": "https://i.postimg.cc/2ygd92x5/stingray-iconcerts.png",
-        "url": "https://dash2.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8"
-      },
-      {
-        "name": "MOVIE MUSIC BY STINGRAY",
-        "image": "https://i.postimg.cc/mrFCmvpg/movie-music-by-stingray.png",
-        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814585/hls/master.m3u8?ads.xumo_channelId=88814585"
-      },
-      {
-        "name": "TIKTOK RADIO",
-        "image": "https://i.postimg.cc/LsbR87mL/tiktok-radio.png",
-        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594"
-      },
-      {
-        "name": "BOX PLAYLIST",
-        "image": "https://i.ibb.co/RHVnH98/box-playlist.png",
-        "url": "https://d3e900fnvjyq99.cloudfront.net/d/BKFNLVLBL20NVRK6FYE0/hls3/now_-1m_15s/m.m3u8"
-      },
-      {
-        "name": "VClassicTV",
-        "image": "https://i.postimg.cc/ZK6g0tTn/vclassic-tv.png",
-        "url": "https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8"
-      },
-      {
-        "name": "VClassicTV Tropical",
-        "image": "https://i.postimg.cc/SRLDDptg/vclassic-tv-tropical.png",
-        "url": "https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8"
-      },
-      {
-        "name": "CANELA MUSIC HITS",
-        "image": "https://i.postimg.cc/QCWpnNFS/CANELA-HITS-0-16x9.webp",
-        "url": "https://amg00658-amg00658c45-canelatv-international-7232.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelamusichits-canelatvinternational/playlist.m3u8"
-      },
-      {
-        "name": "CANELA REGIONAL MX",
-        "image": "https://i.postimg.cc/bNk5Zpmk/CANELA-REGIONAL-MX-0-16x9.webp",
-        "url": "https://amg00658-amg00658c46-canelatv-international-7298.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-channelb-canelatvinternational/playlist.m3u8"
-      },
-      {
-        "name": "MI GENTE 3.0",
-        "image": "https://i.ibb.co/QMJ9YNS/mi-gente-3-0.png",
-        "url": "https://byecableiptvnew3.ddns.net:443/ENVIVOMIGENTE/index.m3u8"
-      },
-      {
-        "name": "TOP TV",
-        "image": "https://i.ibb.co/svkq8Y7H/Top-TV-logo-svg.png",
-        "url": "https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8"
-      },
-      {
-        "name": "NEW KPOP",
-        "image": "https://i.ibb.co/BGxBxvX/new-kpop.png",
-        "url": "https://d3sp12rkfenklh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8590bzk53m6cd/live/newid_338_fd18dfd9/samsung_tvplus/index.m3u8?apikey=b97c7a7d0c82424bb607e141ef215779&auth=2fc034f7-8ea7eec6-1badd192-856e5919"
-      },
-      {
-        "name": "K-POP BY CJ ENM",
-        "image": "https://i.ibb.co/WkFpM7k/k-pop-cj-enm.png",
-        "url": "https://d3kmrn2mstrnk5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8"
-      },
-      {
-        "name": "TRACE URBAN",
-        "image": "https://i.imgur.com/DLIbUMx.png",
-        "url": "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8"
-      },
-      {
-        "name": "TRACE HITS",
-        "image": "https://i.imgur.com/Vvxz6KX.png",
-        "url": "https://channels.trace.plus/Traceprod/URBAN_FR/.m3u8"
-      },
-      {
-        "name": "TRACE LATINA",
-        "image": "https://i.imgur.com/CUVAi4u.png",
-        "url": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8"
-      },
-      {
-        "name": "TRACE GOSPEL",
-        "image": "https://i.imgur.com/X0UmU3K.png",
-        "url": "https://channels.trace.plus/Traceprod/GOSPEL_FR/.m3u8"
-      },
-      {
-        "name": "TRACE BRASIL",
-        "image": "https://i.imgur.com/DFBocPu.png",
-        "url": "https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "TRACE UK",
-        "image": "https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",
-        "url": "https://channels.trace.plus/Traceprod/UK_FAST/abr.m3u8"
-      },
-      {
-        "name": "COOL SUMMER",
-        "image": "https://i.ibb.co/7k7VVLd/cool-summer.png",
-        "url": "https://d3mza6qljp67l5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rpc4qub3zg7qt/csts.m3u8"
-      },
-      {
-        "name": "CMC TV",
-        "image": "https://media.tvup.cloud/canales/color_lg_5b1e8713dd713247dee47267.png",
-        "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/chunklist.m3u8"
-      },
-      {
-        "name": "DEF JAM",
-        "image": "https://i.ibb.co/Bq0jhwL/def-jam.png",
-        "url": "https://d1t9jj3kgy7bur.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m84lyt8jpwc3r/gigs.m3u8"
-      },
-      {
-        "name": "HIP HOP TV",
-        "image": "https://i.ibb.co/JrGSVR4/hip-hop-tv.png",
-        "url": "https://9ea6ba0f84904cf4b17433f6a489638b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8"
-      },
-      {
-        "name": "ROCK TV",
-        "image": "https://i.ibb.co/myJgqVR/ROCK-TV.png",
-        "url": "https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_RockTV/playlist.m3u8"
-      },
-      {
-        "name": "70-80 it",
-        "image": "https://i.ibb.co/HTm3wJW/70-80-it.png",
-        "url": "https://585b674743bbb.streamlock.net/9050/9050/chunklist_w2077975936.m3u8"
-      },
-      {
-        "name": "NOW 70s",
-        "image": "https://i.ibb.co/nyVp8rQ/NOW-70s.png",
-        "url": "http://118.142.17.190:8278/now70hls/playlist.m3u8"
-      },
-      {
-        "name": "NOW 80s",
-        "image": "https://i.ibb.co/MxMq06s1/NOW-80s-logo.png",
-        "url": "http://118.142.17.190:8278/now80hls/playlist.m3u8"
-      },
-      {
-        "name": "NOW 90s 00s",
-        "image": "https://i.postimg.cc/Jn7T2Zmz/now-90s00s.png",
-        "url": "http://118.142.17.190:8278/now00hls/playlist.m3u8"
-      },
-      {
-        "name": "NOW ROCK",
-        "image": "https://i.postimg.cc/BQ8g5X43/NOW-Rock-logo.png",
-        "url": "http://118.142.17.190:8278/now90hls/playlist.m3u8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-        }
-      },
-      {
-        "name": "RETRO PLUS SEÑAL 1",
-        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
-        "url": "https://video06.logicahost.com.br/retropluslive01/retropluslive01/playlist.m3u8"
-      },
-      {
-        "name": "RETRO PLUS SEÑAL 2",
-        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
-        "url": "https://video06.logicahost.com.br/retropluslive02/retropluslive02/playlist.m3u8"
-      },
-      {
-        "name": "RADIO CAPITAL",
-        "image": "https://i.postimg.cc/4xkSmztV/Radio-Capital-logo-2020-svg.png",
-        "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8"
-      }
-    ]
-  },
-  "#23": {
-    "name": "🎵 MÚSICA",
-    "samples": [
-      {
-        "number": 500,
-        "name": "HEI NOW",
-        "callSign": "HEINOW",
-        "id": "25SamQ6G7oXYC9JA6suG1Q",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/25SamQ6G7oXYC9JA6suG1Q?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c4eds/HEI_NOW/SA_Live_dash_enc/HEI_NOW.mpd",
-        "key": "c0d244daa9dc6f4ee4ce22d500c1eddb:abb2d1767b1114c981a0666ad5913c19",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 501,
-        "name": "QUIERO HD",
-        "callSign": "QUIERO",
-        "id": "pWSGmQ4yaCOlkok_QtzNWQ",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/pWSGmQ4yaCOlkok_QtzNWQ?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/Quiero_HD/SA_Live_dash_enc/Quiero_HD.mpd",
-        "key": "b650f8342cb564426d68304411bbfe8b:91c659df1f76ccc54ccd865517824e34",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 502,
-        "name": "MTV HD",
-        "callSign": "MTV",
-        "id": "n04YtKT8WwRPjAfxJC6FTA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/n04YtKT8WwRPjAfxJC6FTA?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/MTV_HD/SA_Live_dash_enc/MTV_HD.mpd",
-        "key": "bbb2956cf5963fb1ae243998ad2722f2:27f1f7ef07abe59d54be2bce4c9a1bc2",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 511,
-        "name": "HTV",
-        "callSign": "HTV",
-        "id": "Unbb9QNr6O9YHLpAaTWiqA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Unbb9QNr6O9YHLpAaTWiqA?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/HTV/SA_Live_dash_enc/HTV.mpd",
-        "key": "3d29ee7a67ff04156c6cb56b90cb5d0e:95139c5421574247ced3d0a10d3bbe12",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 512,
-        "name": "ALLEGRO HD",
-        "callSign": "ALLEGRO",
-        "id": "Mpn70pqyaDdZN60vclCdHw",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Mpn70pqyaDdZN60vclCdHw?tags=CH_LOGO",
-        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/AllegroHD/SA_Live_dash_enc/AllegroHD.mpd",
-        "key": "048295f82090bff12841e5bfedc9b767:fa591524a3b90a3aaf633aae2a14abe7",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "name": "MTV Biggest Pop",
-        "image": "https://images.pluto.tv/channels/6047fabfce6e8e00070bcc9f/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
-      },
-      {
-        "name": "MTV Spankin' New",
-        "image": "https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
-      },
-      {
-        "name": "MTV Flow Latino",
-        "image": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
-      },
-      {
-        "name": "MTV CLASSICS",
-        "image": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
-      },
-      {
-        "name": "MTV ROCKS",
-        "image": "https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8"
-      },
-      {
-        "name": "STINGRAY TIKTOK RADIO",
-        "image": "https://images.pluto.tv/channels/63dac1b78795f300086d5ca6/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-63dac1b78795f300086d5ca6.m3u8"
-      },
-      {
-        "name": "CONCERT CHANNEL",
-        "image": "https://images.pluto.tv/channels/6868152657543d1f8be4ece3/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8"
-      },
-      {
-        "name": "MUSIC BOX HITS",
-        "image": "https://musicboxhits.com/music_box_hits_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX DANCE",
-        "image": "https://musicboxdance.com/music_box_dance_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX CLASSIC",
-        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX SEXY",
-        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "Holidayscapes",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
-        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
-      },
-      {
-        "name": "Conciertos Por Stingray",
-        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
-      },
-      {
-        "name": "Stingray Qello Concerts",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Classic Rock",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "MUSIC BOX HITS",
-        "image": "https://musicboxhits.com/music_box_hits_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX DANCE",
-        "image": "https://musicboxdance.com/music_box_dance_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX CLASSIC",
-        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "MUSIC BOX SEXY",
-        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
-        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
-        "license_type": "widevine",
-        "license_key": "https://drm.antik.sk/widevine/key",
-        "headers": {
-          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
-          "Referer": "https://webtv.sk/"
-        }
-      },
-      {
-        "name": "Holidayscapes",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
-        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
-      },
-      {
-        "name": "Conciertos Por Stingray",
-        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
-      },
-      {
-        "name": "Stingray Qello Concerts",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Classic Rock",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Classica",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Stingray_Classica_Logo_10.2019.svg/3840px-Stingray_Classica_Logo_10.2019.svg.png",
-        "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray CMusic",
-        "image": "https://i.imgur.com/3UppN5P.png",
-        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray DJAZZ",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500025GS_20240826T191202SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Movie Music",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700003DP_20260421T141750SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Easy Listening",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500011J3_20260421T143139SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Flashback 70s",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500008IJ_20260421T143136SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Hit List",
-        "image": "https://i.imgur.com/lgpIwId.png",
-        "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Holiday Hits",
-        "image": "https://i.imgur.com/4xVVKH8.png",
-        "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Hot Country",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Karaoke Por Stingray",
-        "image": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-        "url": "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8"
-      },
-      {
-        "name": "Stingray Karaoke US",
-        "image": "https://i.imgur.com/9TLTLS3.png",
-        "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Hip Hop",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500010MT_20260421T141910SQUARE.png",
-        "url": "https://jmp2.uk/stvp-USBD3500010MT"
-      },
-      {
-        "name": "Stingray Euro Hits",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700002UF_20260421T143051SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Soft Hits",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700007GV_20260421T143101SQUARE.png",
-        "url": "https://jmp2.uk/stvp-US4700007GV"
-      },
-      {
-        "name": "Stingray Jukebox Oldies",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700006XL_20260421T143057SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Country Greats",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700005EA_20260421T143054SQUARE.png",
-        "url": "https://jmp2.uk/stvp-US4700005EA"
-      },
-      {
-        "name": "Stingray Hot Country",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
-        "url": "https://jmp2.uk/stvp-USBD3300021KV"
-      },
-      {
-        "name": "Stingray Greatest Hits",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500022DN_20251230T035623SQUARE.png",
-        "url": "https://jmp2.uk/stvp-USBD3500022DN"
-      },
-      {
-        "name": "Stingray Naturescape",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508705A_20250630T232500SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Nothin' But 90s",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000149S_20260421T143145SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Pop Adult",
-        "image": "https://i.imgur.com/H2ugC9L.png",
-        "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Remember the 80s",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300022QK_20260421T143132SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Rock Alternative",
-        "image": "https://i.imgur.com/mt8ulVX.png",
-        "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Romance Latino",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500017CE_20260421T141914SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Smooth Jazz",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000128A_20260421T143142SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Soul Storm",
-        "image": "https://i.imgur.com/dU1KC3f.png",
-        "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray The Spa",
-        "image": "https://i.imgur.com/ywAN923.png",
-        "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Today's KPOP",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500016NH_20250630T232451SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Today's Latin Pop",
-        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500009Y3_20260421T141859SQUARE.png",
-        "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray Urban Beat",
-        "image": "https://i.imgur.com/Os3kRRP.png",
-        "url": "https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8"
-      },
-      {
-        "name": "Stingray iConcerts",
-        "image": "https://i.postimg.cc/2ygd92x5/stingray-iconcerts.png",
-        "url": "https://dash2.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8"
-      },
-      {
-        "name": "MOVIE MUSIC BY STINGRAY",
-        "image": "https://i.postimg.cc/mrFCmvpg/movie-music-by-stingray.png",
-        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814585/hls/master.m3u8?ads.xumo_channelId=88814585"
-      },
-      {
-        "name": "TIKTOK RADIO",
-        "image": "https://i.postimg.cc/LsbR87mL/tiktok-radio.png",
-        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594"
-      },
-      {
-        "name": "BOX PLAYLIST",
-        "image": "https://i.ibb.co/RHVnH98/box-playlist.png",
-        "url": "https://d3e900fnvjyq99.cloudfront.net/d/BKFNLVLBL20NVRK6FYE0/hls3/now_-1m_15s/m.m3u8"
-      },
-      {
-        "name": "VClassicTV",
-        "image": "https://i.postimg.cc/ZK6g0tTn/vclassic-tv.png",
-        "url": "https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8"
-      },
-      {
-        "name": "VClassicTV Tropical",
-        "image": "https://i.postimg.cc/SRLDDptg/vclassic-tv-tropical.png",
-        "url": "https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8"
-      },
-      {
-        "name": "CANELA MUSIC HITS",
-        "image": "https://i.postimg.cc/QCWpnNFS/CANELA-HITS-0-16x9.webp",
-        "url": "https://amg00658-amg00658c45-canelatv-international-7232.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelamusichits-canelatvinternational/playlist.m3u8"
-      },
-      {
-        "name": "CANELA REGIONAL MX",
-        "image": "https://i.postimg.cc/bNk5Zpmk/CANELA-REGIONAL-MX-0-16x9.webp",
-        "url": "https://amg00658-amg00658c46-canelatv-international-7298.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-channelb-canelatvinternational/playlist.m3u8"
-      },
-      {
-        "name": "MI GENTE 3.0",
-        "image": "https://i.ibb.co/QMJ9YNS/mi-gente-3-0.png",
-        "url": "https://byecableiptvnew3.ddns.net:443/ENVIVOMIGENTE/index.m3u8"
-      },
-      {
-        "name": "TOP TV",
-        "image": "https://i.ibb.co/svkq8Y7H/Top-TV-logo-svg.png",
-        "url": "https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8"
-      },
-      {
-        "name": "NEW KPOP",
-        "image": "https://i.ibb.co/BGxBxvX/new-kpop.png",
-        "url": "https://d3sp12rkfenklh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8590bzk53m6cd/live/newid_338_fd18dfd9/samsung_tvplus/index.m3u8?apikey=b97c7a7d0c82424bb607e141ef215779&auth=2fc034f7-8ea7eec6-1badd192-856e5919"
-      },
-      {
-        "name": "K-POP BY CJ ENM",
-        "image": "https://i.ibb.co/WkFpM7k/k-pop-cj-enm.png",
-        "url": "https://d3kmrn2mstrnk5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8"
-      },
-      {
-        "name": "TRACE URBAN",
-        "image": "https://i.imgur.com/DLIbUMx.png",
-        "url": "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8"
-      },
-      {
-        "name": "TRACE HITS",
-        "image": "https://i.imgur.com/Vvxz6KX.png",
-        "url": "https://channels.trace.plus/Traceprod/URBAN_FR/.m3u8"
-      },
-      {
-        "name": "TRACE LATINA",
-        "image": "https://i.imgur.com/CUVAi4u.png",
-        "url": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8"
-      },
-      {
-        "name": "TRACE GOSPEL",
-        "image": "https://i.imgur.com/X0UmU3K.png",
-        "url": "https://channels.trace.plus/Traceprod/GOSPEL_FR/.m3u8"
-      },
-      {
-        "name": "TRACE BRASIL",
-        "image": "https://i.imgur.com/DFBocPu.png",
-        "url": "https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "TRACE UK",
-        "image": "https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",
-        "url": "https://channels.trace.plus/Traceprod/UK_FAST/abr.m3u8"
-      },
-      {
-        "name": "COOL SUMMER",
-        "image": "https://i.ibb.co/7k7VVLd/cool-summer.png",
-        "url": "https://d3mza6qljp67l5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rpc4qub3zg7qt/csts.m3u8"
-      },
-      {
-        "name": "CMC TV",
-        "image": "https://media.tvup.cloud/canales/color_lg_5b1e8713dd713247dee47267.png",
-        "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/chunklist.m3u8"
-      },
-      {
-        "name": "DEF JAM",
-        "image": "https://i.ibb.co/Bq0jhwL/def-jam.png",
-        "url": "https://d1t9jj3kgy7bur.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m84lyt8jpwc3r/gigs.m3u8"
-      },
-      {
-        "name": "HIP HOP TV",
-        "image": "https://i.ibb.co/JrGSVR4/hip-hop-tv.png",
-        "url": "https://9ea6ba0f84904cf4b17433f6a489638b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8"
-      },
-      {
-        "name": "ROCK TV",
-        "image": "https://i.ibb.co/myJgqVR/ROCK-TV.png",
-        "url": "https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_RockTV/playlist.m3u8"
-      },
-      {
-        "name": "70-80 it",
-        "image": "https://i.ibb.co/HTm3wJW/70-80-it.png",
-        "url": "https://585b674743bbb.streamlock.net/9050/9050/chunklist_w2077975936.m3u8"
-      },
-      {
-        "name": "NOW 70s",
-        "image": "https://i.ibb.co/nyVp8rQ/NOW-70s.png",
-        "url": "http://118.142.17.190:8278/now70hls/playlist.m3u8"
-      },
-      {
-        "name": "NOW 80s",
-        "image": "https://i.ibb.co/MxMq06s1/NOW-80s-logo.png",
-        "url": "http://118.142.17.190:8278/now80hls/playlist.m3u8"
-      },
-      {
-        "name": "NOW 90s 00s",
-        "image": "https://i.postimg.cc/Jn7T2Zmz/now-90s00s.png",
-        "url": "http://118.142.17.190:8278/now00hls/playlist.m3u8"
-      },
-      {
-        "name": "NOW ROCK",
-        "image": "https://i.postimg.cc/BQ8g5X43/NOW-Rock-logo.png",
-        "url": "http://118.142.17.190:8278/now90hls/playlist.m3u8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-        }
-      },
-      {
-        "name": "RETRO PLUS SEÑAL 1",
-        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
-        "url": "https://video06.logicahost.com.br/retropluslive01/retropluslive01/playlist.m3u8"
-      },
-      {
-        "name": "RETRO PLUS SEÑAL 2",
-        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
-        "url": "https://video06.logicahost.com.br/retropluslive02/retropluslive02/playlist.m3u8"
-      },
-      {
-        "name": "RADIO CAPITAL",
-        "image": "https://i.postimg.cc/4xkSmztV/Radio-Capital-logo-2020-svg.png",
-        "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8"
       }
     ]
   },
   "#24": {
+    "name": "🙏 RELIGIOSOS",
+    "samples": [
+      {
+        "number": 80,
+        "name": "EWTN",
+        "callSign": "EWTN",
+        "id": "lMNtmsIs9OfsJ-ZxIG92zA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/lMNtmsIs9OfsJ-ZxIG92zA?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
+        "key": "5c535a3ea83cce6c38a8af04a0760789:1a15d611780ac05139d7322e01096d44",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 81,
+        "name": "CANAL LUZ",
+        "callSign": "CANAL LUZ",
+        "id": "skR_HWeVKregO8eFKeplew",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/skR_HWeVKregO8eFKeplew?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/CANAL_LUZ/SA_Live_dash_enc/CANAL_LUZ.mpd",
+        "key": "10a8ee790a2db7be6705933bd0757d57:610abdabea96d111bbce6beaaa470782",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 82,
+        "name": "DAYSTAR",
+        "callSign": "DAYSTAR",
+        "id": "FFhFxULf0K51e_tXUuG-Ew",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/FFhFxULf0K51e_tXUuG-Ew?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/Daystar/SA_Live_dash_enc/Daystar.mpd",
+        "key": "80713dc775639c89db2dcbffeff2358d:e3fef4df1c74d010a5e021297e5bbf46",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      }
+    ]
+  },
+  "#25": {
+    "name": "🎵 MÚSICA",
+    "samples": [
+      {
+        "number": 500,
+        "name": "HEI NOW",
+        "callSign": "HEINOW",
+        "id": "25SamQ6G7oXYC9JA6suG1Q",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/25SamQ6G7oXYC9JA6suG1Q?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c4eds/HEI_NOW/SA_Live_dash_enc/HEI_NOW.mpd",
+        "key": "c0d244daa9dc6f4ee4ce22d500c1eddb:abb2d1767b1114c981a0666ad5913c19",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 501,
+        "name": "QUIERO HD",
+        "callSign": "QUIERO",
+        "id": "pWSGmQ4yaCOlkok_QtzNWQ",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/pWSGmQ4yaCOlkok_QtzNWQ?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/Quiero_HD/SA_Live_dash_enc/Quiero_HD.mpd",
+        "key": "b650f8342cb564426d68304411bbfe8b:91c659df1f76ccc54ccd865517824e34",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 502,
+        "name": "MTV HD",
+        "callSign": "MTV",
+        "id": "n04YtKT8WwRPjAfxJC6FTA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/n04YtKT8WwRPjAfxJC6FTA?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/MTV_HD/SA_Live_dash_enc/MTV_HD.mpd",
+        "key": "bbb2956cf5963fb1ae243998ad2722f2:27f1f7ef07abe59d54be2bce4c9a1bc2",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 511,
+        "name": "HTV",
+        "callSign": "HTV",
+        "id": "Unbb9QNr6O9YHLpAaTWiqA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Unbb9QNr6O9YHLpAaTWiqA?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/HTV/SA_Live_dash_enc/HTV.mpd",
+        "key": "3d29ee7a67ff04156c6cb56b90cb5d0e:95139c5421574247ced3d0a10d3bbe12",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 512,
+        "name": "ALLEGRO HD",
+        "callSign": "ALLEGRO",
+        "id": "Mpn70pqyaDdZN60vclCdHw",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Mpn70pqyaDdZN60vclCdHw?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/AllegroHD/SA_Live_dash_enc/AllegroHD.mpd",
+        "key": "048295f82090bff12841e5bfedc9b767:fa591524a3b90a3aaf633aae2a14abe7",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "name": "MTV Biggest Pop",
+        "image": "https://images.pluto.tv/channels/6047fabfce6e8e00070bcc9f/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
+      },
+      {
+        "name": "MTV Spankin' New",
+        "image": "https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
+      },
+      {
+        "name": "MTV Flow Latino",
+        "image": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
+      },
+      {
+        "name": "MTV CLASSICS",
+        "image": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
+      },
+      {
+        "name": "MTV ROCKS",
+        "image": "https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8"
+      },
+      {
+        "name": "STINGRAY TIKTOK RADIO",
+        "image": "https://images.pluto.tv/channels/63dac1b78795f300086d5ca6/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-63dac1b78795f300086d5ca6.m3u8"
+      },
+      {
+        "name": "CONCERT CHANNEL",
+        "image": "https://images.pluto.tv/channels/6868152657543d1f8be4ece3/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8"
+      },
+      {
+        "name": "MUSIC BOX HITS",
+        "image": "https://musicboxhits.com/music_box_hits_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX DANCE",
+        "image": "https://musicboxdance.com/music_box_dance_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX CLASSIC",
+        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX SEXY",
+        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "Holidayscapes",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
+        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
+      },
+      {
+        "name": "Conciertos Por Stingray",
+        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
+      },
+      {
+        "name": "Stingray Qello Concerts",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Classic Rock",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "MUSIC BOX HITS",
+        "image": "https://musicboxhits.com/music_box_hits_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX DANCE",
+        "image": "https://musicboxdance.com/music_box_dance_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX CLASSIC",
+        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX SEXY",
+        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "Holidayscapes",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
+        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
+      },
+      {
+        "name": "Conciertos Por Stingray",
+        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
+      },
+      {
+        "name": "Stingray Qello Concerts",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Classic Rock",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Classica",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Stingray_Classica_Logo_10.2019.svg/3840px-Stingray_Classica_Logo_10.2019.svg.png",
+        "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray CMusic",
+        "image": "https://i.imgur.com/3UppN5P.png",
+        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray DJAZZ",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500025GS_20240826T191202SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Movie Music",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700003DP_20260421T141750SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Easy Listening",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500011J3_20260421T143139SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Flashback 70s",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500008IJ_20260421T143136SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Hit List",
+        "image": "https://i.imgur.com/lgpIwId.png",
+        "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Holiday Hits",
+        "image": "https://i.imgur.com/4xVVKH8.png",
+        "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Hot Country",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Karaoke Por Stingray",
+        "image": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8"
+      },
+      {
+        "name": "Stingray Karaoke US",
+        "image": "https://i.imgur.com/9TLTLS3.png",
+        "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Hip Hop",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500010MT_20260421T141910SQUARE.png",
+        "url": "https://jmp2.uk/stvp-USBD3500010MT"
+      },
+      {
+        "name": "Stingray Euro Hits",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700002UF_20260421T143051SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Soft Hits",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700007GV_20260421T143101SQUARE.png",
+        "url": "https://jmp2.uk/stvp-US4700007GV"
+      },
+      {
+        "name": "Stingray Jukebox Oldies",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700006XL_20260421T143057SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Country Greats",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700005EA_20260421T143054SQUARE.png",
+        "url": "https://jmp2.uk/stvp-US4700005EA"
+      },
+      {
+        "name": "Stingray Hot Country",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
+        "url": "https://jmp2.uk/stvp-USBD3300021KV"
+      },
+      {
+        "name": "Stingray Greatest Hits",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500022DN_20251230T035623SQUARE.png",
+        "url": "https://jmp2.uk/stvp-USBD3500022DN"
+      },
+      {
+        "name": "Stingray Naturescape",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508705A_20250630T232500SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Nothin' But 90s",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000149S_20260421T143145SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Pop Adult",
+        "image": "https://i.imgur.com/H2ugC9L.png",
+        "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Remember the 80s",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300022QK_20260421T143132SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Rock Alternative",
+        "image": "https://i.imgur.com/mt8ulVX.png",
+        "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Romance Latino",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500017CE_20260421T141914SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Smooth Jazz",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000128A_20260421T143142SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Soul Storm",
+        "image": "https://i.imgur.com/dU1KC3f.png",
+        "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray The Spa",
+        "image": "https://i.imgur.com/ywAN923.png",
+        "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Today's KPOP",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500016NH_20250630T232451SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Today's Latin Pop",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500009Y3_20260421T141859SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Urban Beat",
+        "image": "https://i.imgur.com/Os3kRRP.png",
+        "url": "https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray iConcerts",
+        "image": "https://i.postimg.cc/2ygd92x5/stingray-iconcerts.png",
+        "url": "https://dash2.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8"
+      },
+      {
+        "name": "MOVIE MUSIC BY STINGRAY",
+        "image": "https://i.postimg.cc/mrFCmvpg/movie-music-by-stingray.png",
+        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814585/hls/master.m3u8?ads.xumo_channelId=88814585"
+      },
+      {
+        "name": "TIKTOK RADIO",
+        "image": "https://i.postimg.cc/LsbR87mL/tiktok-radio.png",
+        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594"
+      },
+      {
+        "name": "BOX PLAYLIST",
+        "image": "https://i.ibb.co/RHVnH98/box-playlist.png",
+        "url": "https://d3e900fnvjyq99.cloudfront.net/d/BKFNLVLBL20NVRK6FYE0/hls3/now_-1m_15s/m.m3u8"
+      },
+      {
+        "name": "VClassicTV",
+        "image": "https://i.postimg.cc/ZK6g0tTn/vclassic-tv.png",
+        "url": "https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8"
+      },
+      {
+        "name": "VClassicTV Tropical",
+        "image": "https://i.postimg.cc/SRLDDptg/vclassic-tv-tropical.png",
+        "url": "https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8"
+      },
+      {
+        "name": "CANELA MUSIC HITS",
+        "image": "https://i.postimg.cc/QCWpnNFS/CANELA-HITS-0-16x9.webp",
+        "url": "https://amg00658-amg00658c45-canelatv-international-7232.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelamusichits-canelatvinternational/playlist.m3u8"
+      },
+      {
+        "name": "CANELA REGIONAL MX",
+        "image": "https://i.postimg.cc/bNk5Zpmk/CANELA-REGIONAL-MX-0-16x9.webp",
+        "url": "https://amg00658-amg00658c46-canelatv-international-7298.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-channelb-canelatvinternational/playlist.m3u8"
+      },
+      {
+        "name": "MI GENTE 3.0",
+        "image": "https://i.ibb.co/QMJ9YNS/mi-gente-3-0.png",
+        "url": "https://byecableiptvnew3.ddns.net:443/ENVIVOMIGENTE/index.m3u8"
+      },
+      {
+        "name": "TOP TV",
+        "image": "https://i.ibb.co/svkq8Y7H/Top-TV-logo-svg.png",
+        "url": "https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8"
+      },
+      {
+        "name": "NEW KPOP",
+        "image": "https://i.ibb.co/BGxBxvX/new-kpop.png",
+        "url": "https://d3sp12rkfenklh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8590bzk53m6cd/live/newid_338_fd18dfd9/samsung_tvplus/index.m3u8?apikey=b97c7a7d0c82424bb607e141ef215779&auth=2fc034f7-8ea7eec6-1badd192-856e5919"
+      },
+      {
+        "name": "K-POP BY CJ ENM",
+        "image": "https://i.ibb.co/WkFpM7k/k-pop-cj-enm.png",
+        "url": "https://d3kmrn2mstrnk5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8"
+      },
+      {
+        "name": "TRACE URBAN",
+        "image": "https://i.imgur.com/DLIbUMx.png",
+        "url": "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8"
+      },
+      {
+        "name": "TRACE HITS",
+        "image": "https://i.imgur.com/Vvxz6KX.png",
+        "url": "https://channels.trace.plus/Traceprod/URBAN_FR/.m3u8"
+      },
+      {
+        "name": "TRACE LATINA",
+        "image": "https://i.imgur.com/CUVAi4u.png",
+        "url": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8"
+      },
+      {
+        "name": "TRACE GOSPEL",
+        "image": "https://i.imgur.com/X0UmU3K.png",
+        "url": "https://channels.trace.plus/Traceprod/GOSPEL_FR/.m3u8"
+      },
+      {
+        "name": "TRACE BRASIL",
+        "image": "https://i.imgur.com/DFBocPu.png",
+        "url": "https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "TRACE UK",
+        "image": "https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",
+        "url": "https://channels.trace.plus/Traceprod/UK_FAST/abr.m3u8"
+      },
+      {
+        "name": "COOL SUMMER",
+        "image": "https://i.ibb.co/7k7VVLd/cool-summer.png",
+        "url": "https://d3mza6qljp67l5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rpc4qub3zg7qt/csts.m3u8"
+      },
+      {
+        "name": "CMC TV",
+        "image": "https://media.tvup.cloud/canales/color_lg_5b1e8713dd713247dee47267.png",
+        "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/chunklist.m3u8"
+      },
+      {
+        "name": "DEF JAM",
+        "image": "https://i.ibb.co/Bq0jhwL/def-jam.png",
+        "url": "https://d1t9jj3kgy7bur.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m84lyt8jpwc3r/gigs.m3u8"
+      },
+      {
+        "name": "HIP HOP TV",
+        "image": "https://i.ibb.co/JrGSVR4/hip-hop-tv.png",
+        "url": "https://9ea6ba0f84904cf4b17433f6a489638b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8"
+      },
+      {
+        "name": "ROCK TV",
+        "image": "https://i.ibb.co/myJgqVR/ROCK-TV.png",
+        "url": "https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_RockTV/playlist.m3u8"
+      },
+      {
+        "name": "70-80 it",
+        "image": "https://i.ibb.co/HTm3wJW/70-80-it.png",
+        "url": "https://585b674743bbb.streamlock.net/9050/9050/chunklist_w2077975936.m3u8"
+      },
+      {
+        "name": "NOW 70s",
+        "image": "https://i.ibb.co/nyVp8rQ/NOW-70s.png",
+        "url": "http://118.142.17.190:8278/now70hls/playlist.m3u8"
+      },
+      {
+        "name": "NOW 80s",
+        "image": "https://i.ibb.co/MxMq06s1/NOW-80s-logo.png",
+        "url": "http://118.142.17.190:8278/now80hls/playlist.m3u8"
+      },
+      {
+        "name": "NOW 90s 00s",
+        "image": "https://i.postimg.cc/Jn7T2Zmz/now-90s00s.png",
+        "url": "http://118.142.17.190:8278/now00hls/playlist.m3u8"
+      },
+      {
+        "name": "NOW ROCK",
+        "image": "https://i.postimg.cc/BQ8g5X43/NOW-Rock-logo.png",
+        "url": "http://118.142.17.190:8278/now90hls/playlist.m3u8",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "RETRO PLUS SEÑAL 1",
+        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
+        "url": "https://video06.logicahost.com.br/retropluslive01/retropluslive01/playlist.m3u8"
+      },
+      {
+        "name": "RETRO PLUS SEÑAL 2",
+        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
+        "url": "https://video06.logicahost.com.br/retropluslive02/retropluslive02/playlist.m3u8"
+      },
+      {
+        "name": "RADIO CAPITAL",
+        "image": "https://i.postimg.cc/4xkSmztV/Radio-Capital-logo-2020-svg.png",
+        "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8"
+      }
+    ]
+  },
+  "#26": {
+    "name": "🎵 MÚSICA",
+    "samples": [
+      {
+        "number": 500,
+        "name": "HEI NOW",
+        "callSign": "HEINOW",
+        "id": "25SamQ6G7oXYC9JA6suG1Q",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/25SamQ6G7oXYC9JA6suG1Q?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c4eds/HEI_NOW/SA_Live_dash_enc/HEI_NOW.mpd",
+        "key": "c0d244daa9dc6f4ee4ce22d500c1eddb:abb2d1767b1114c981a0666ad5913c19",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 501,
+        "name": "QUIERO HD",
+        "callSign": "QUIERO",
+        "id": "pWSGmQ4yaCOlkok_QtzNWQ",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/pWSGmQ4yaCOlkok_QtzNWQ?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/Quiero_HD/SA_Live_dash_enc/Quiero_HD.mpd",
+        "key": "b650f8342cb564426d68304411bbfe8b:91c659df1f76ccc54ccd865517824e34",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 502,
+        "name": "MTV HD",
+        "callSign": "MTV",
+        "id": "n04YtKT8WwRPjAfxJC6FTA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/n04YtKT8WwRPjAfxJC6FTA?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/MTV_HD/SA_Live_dash_enc/MTV_HD.mpd",
+        "key": "bbb2956cf5963fb1ae243998ad2722f2:27f1f7ef07abe59d54be2bce4c9a1bc2",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 511,
+        "name": "HTV",
+        "callSign": "HTV",
+        "id": "Unbb9QNr6O9YHLpAaTWiqA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Unbb9QNr6O9YHLpAaTWiqA?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c6eds/HTV/SA_Live_dash_enc/HTV.mpd",
+        "key": "3d29ee7a67ff04156c6cb56b90cb5d0e:95139c5421574247ced3d0a10d3bbe12",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 512,
+        "name": "ALLEGRO HD",
+        "callSign": "ALLEGRO",
+        "id": "Mpn70pqyaDdZN60vclCdHw",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/Mpn70pqyaDdZN60vclCdHw?tags=CH_LOGO",
+        "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c7eds/AllegroHD/SA_Live_dash_enc/AllegroHD.mpd",
+        "key": "048295f82090bff12841e5bfedc9b767:fa591524a3b90a3aaf633aae2a14abe7",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "name": "MTV Biggest Pop",
+        "image": "https://images.pluto.tv/channels/6047fabfce6e8e00070bcc9f/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
+      },
+      {
+        "name": "MTV Spankin' New",
+        "image": "https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
+      },
+      {
+        "name": "MTV Flow Latino",
+        "image": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
+      },
+      {
+        "name": "MTV CLASSICS",
+        "image": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
+      },
+      {
+        "name": "MTV ROCKS",
+        "image": "https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8"
+      },
+      {
+        "name": "STINGRAY TIKTOK RADIO",
+        "image": "https://images.pluto.tv/channels/63dac1b78795f300086d5ca6/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-63dac1b78795f300086d5ca6.m3u8"
+      },
+      {
+        "name": "CONCERT CHANNEL",
+        "image": "https://images.pluto.tv/channels/6868152657543d1f8be4ece3/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8"
+      },
+      {
+        "name": "MUSIC BOX HITS",
+        "image": "https://musicboxhits.com/music_box_hits_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX DANCE",
+        "image": "https://musicboxdance.com/music_box_dance_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX CLASSIC",
+        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX SEXY",
+        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "Holidayscapes",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
+        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
+      },
+      {
+        "name": "Conciertos Por Stingray",
+        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
+      },
+      {
+        "name": "Stingray Qello Concerts",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Classic Rock",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "MUSIC BOX HITS",
+        "image": "https://musicboxhits.com/music_box_hits_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX DANCE",
+        "image": "https://musicboxdance.com/music_box_dance_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX CLASSIC",
+        "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "MUSIC BOX SEXY",
+        "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
+        "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
+        "license_type": "widevine",
+        "license_key": "https://drm.antik.sk/widevine/key",
+        "headers": {
+          "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+          "Referer": "https://webtv.sk/"
+        }
+      },
+      {
+        "name": "Holidayscapes",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
+        "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
+      },
+      {
+        "name": "Conciertos Por Stingray",
+        "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
+      },
+      {
+        "name": "Stingray Qello Concerts",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Classic Rock",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Classica",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Stingray_Classica_Logo_10.2019.svg/3840px-Stingray_Classica_Logo_10.2019.svg.png",
+        "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray CMusic",
+        "image": "https://i.imgur.com/3UppN5P.png",
+        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray DJAZZ",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500025GS_20240826T191202SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Movie Music",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700003DP_20260421T141750SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Easy Listening",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500011J3_20260421T143139SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Flashback 70s",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500008IJ_20260421T143136SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Hit List",
+        "image": "https://i.imgur.com/lgpIwId.png",
+        "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Holiday Hits",
+        "image": "https://i.imgur.com/4xVVKH8.png",
+        "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Hot Country",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Karaoke Por Stingray",
+        "image": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
+        "url": "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8"
+      },
+      {
+        "name": "Stingray Karaoke US",
+        "image": "https://i.imgur.com/9TLTLS3.png",
+        "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Hip Hop",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500010MT_20260421T141910SQUARE.png",
+        "url": "https://jmp2.uk/stvp-USBD3500010MT"
+      },
+      {
+        "name": "Stingray Euro Hits",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700002UF_20260421T143051SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Soft Hits",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700007GV_20260421T143101SQUARE.png",
+        "url": "https://jmp2.uk/stvp-US4700007GV"
+      },
+      {
+        "name": "Stingray Jukebox Oldies",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700006XL_20260421T143057SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Country Greats",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700005EA_20260421T143054SQUARE.png",
+        "url": "https://jmp2.uk/stvp-US4700005EA"
+      },
+      {
+        "name": "Stingray Hot Country",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
+        "url": "https://jmp2.uk/stvp-USBD3300021KV"
+      },
+      {
+        "name": "Stingray Greatest Hits",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500022DN_20251230T035623SQUARE.png",
+        "url": "https://jmp2.uk/stvp-USBD3500022DN"
+      },
+      {
+        "name": "Stingray Naturescape",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508705A_20250630T232500SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Nothin' But 90s",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000149S_20260421T143145SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Pop Adult",
+        "image": "https://i.imgur.com/H2ugC9L.png",
+        "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Remember the 80s",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300022QK_20260421T143132SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Rock Alternative",
+        "image": "https://i.imgur.com/mt8ulVX.png",
+        "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Romance Latino",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500017CE_20260421T141914SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Smooth Jazz",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000128A_20260421T143142SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Soul Storm",
+        "image": "https://i.imgur.com/dU1KC3f.png",
+        "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray The Spa",
+        "image": "https://i.imgur.com/ywAN923.png",
+        "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Today's KPOP",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500016NH_20250630T232451SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Today's Latin Pop",
+        "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500009Y3_20260421T141859SQUARE.png",
+        "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Urban Beat",
+        "image": "https://i.imgur.com/Os3kRRP.png",
+        "url": "https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray iConcerts",
+        "image": "https://i.postimg.cc/2ygd92x5/stingray-iconcerts.png",
+        "url": "https://dash2.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8"
+      },
+      {
+        "name": "MOVIE MUSIC BY STINGRAY",
+        "image": "https://i.postimg.cc/mrFCmvpg/movie-music-by-stingray.png",
+        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814585/hls/master.m3u8?ads.xumo_channelId=88814585"
+      },
+      {
+        "name": "TIKTOK RADIO",
+        "image": "https://i.postimg.cc/LsbR87mL/tiktok-radio.png",
+        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594"
+      },
+      {
+        "name": "BOX PLAYLIST",
+        "image": "https://i.ibb.co/RHVnH98/box-playlist.png",
+        "url": "https://d3e900fnvjyq99.cloudfront.net/d/BKFNLVLBL20NVRK6FYE0/hls3/now_-1m_15s/m.m3u8"
+      },
+      {
+        "name": "VClassicTV",
+        "image": "https://i.postimg.cc/ZK6g0tTn/vclassic-tv.png",
+        "url": "https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8"
+      },
+      {
+        "name": "VClassicTV Tropical",
+        "image": "https://i.postimg.cc/SRLDDptg/vclassic-tv-tropical.png",
+        "url": "https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8"
+      },
+      {
+        "name": "CANELA MUSIC HITS",
+        "image": "https://i.postimg.cc/QCWpnNFS/CANELA-HITS-0-16x9.webp",
+        "url": "https://amg00658-amg00658c45-canelatv-international-7232.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelamusichits-canelatvinternational/playlist.m3u8"
+      },
+      {
+        "name": "CANELA REGIONAL MX",
+        "image": "https://i.postimg.cc/bNk5Zpmk/CANELA-REGIONAL-MX-0-16x9.webp",
+        "url": "https://amg00658-amg00658c46-canelatv-international-7298.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-channelb-canelatvinternational/playlist.m3u8"
+      },
+      {
+        "name": "MI GENTE 3.0",
+        "image": "https://i.ibb.co/QMJ9YNS/mi-gente-3-0.png",
+        "url": "https://byecableiptvnew3.ddns.net:443/ENVIVOMIGENTE/index.m3u8"
+      },
+      {
+        "name": "TOP TV",
+        "image": "https://i.ibb.co/svkq8Y7H/Top-TV-logo-svg.png",
+        "url": "https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8"
+      },
+      {
+        "name": "NEW KPOP",
+        "image": "https://i.ibb.co/BGxBxvX/new-kpop.png",
+        "url": "https://d3sp12rkfenklh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8590bzk53m6cd/live/newid_338_fd18dfd9/samsung_tvplus/index.m3u8?apikey=b97c7a7d0c82424bb607e141ef215779&auth=2fc034f7-8ea7eec6-1badd192-856e5919"
+      },
+      {
+        "name": "K-POP BY CJ ENM",
+        "image": "https://i.ibb.co/WkFpM7k/k-pop-cj-enm.png",
+        "url": "https://d3kmrn2mstrnk5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8"
+      },
+      {
+        "name": "TRACE URBAN",
+        "image": "https://i.imgur.com/DLIbUMx.png",
+        "url": "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8"
+      },
+      {
+        "name": "TRACE HITS",
+        "image": "https://i.imgur.com/Vvxz6KX.png",
+        "url": "https://channels.trace.plus/Traceprod/URBAN_FR/.m3u8"
+      },
+      {
+        "name": "TRACE LATINA",
+        "image": "https://i.imgur.com/CUVAi4u.png",
+        "url": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8"
+      },
+      {
+        "name": "TRACE GOSPEL",
+        "image": "https://i.imgur.com/X0UmU3K.png",
+        "url": "https://channels.trace.plus/Traceprod/GOSPEL_FR/.m3u8"
+      },
+      {
+        "name": "TRACE BRASIL",
+        "image": "https://i.imgur.com/DFBocPu.png",
+        "url": "https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "TRACE UK",
+        "image": "https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",
+        "url": "https://channels.trace.plus/Traceprod/UK_FAST/abr.m3u8"
+      },
+      {
+        "name": "COOL SUMMER",
+        "image": "https://i.ibb.co/7k7VVLd/cool-summer.png",
+        "url": "https://d3mza6qljp67l5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rpc4qub3zg7qt/csts.m3u8"
+      },
+      {
+        "name": "CMC TV",
+        "image": "https://media.tvup.cloud/canales/color_lg_5b1e8713dd713247dee47267.png",
+        "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/chunklist.m3u8"
+      },
+      {
+        "name": "DEF JAM",
+        "image": "https://i.ibb.co/Bq0jhwL/def-jam.png",
+        "url": "https://d1t9jj3kgy7bur.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m84lyt8jpwc3r/gigs.m3u8"
+      },
+      {
+        "name": "HIP HOP TV",
+        "image": "https://i.ibb.co/JrGSVR4/hip-hop-tv.png",
+        "url": "https://9ea6ba0f84904cf4b17433f6a489638b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8"
+      },
+      {
+        "name": "ROCK TV",
+        "image": "https://i.ibb.co/myJgqVR/ROCK-TV.png",
+        "url": "https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_RockTV/playlist.m3u8"
+      },
+      {
+        "name": "70-80 it",
+        "image": "https://i.ibb.co/HTm3wJW/70-80-it.png",
+        "url": "https://585b674743bbb.streamlock.net/9050/9050/chunklist_w2077975936.m3u8"
+      },
+      {
+        "name": "NOW 70s",
+        "image": "https://i.ibb.co/nyVp8rQ/NOW-70s.png",
+        "url": "http://118.142.17.190:8278/now70hls/playlist.m3u8"
+      },
+      {
+        "name": "NOW 80s",
+        "image": "https://i.ibb.co/MxMq06s1/NOW-80s-logo.png",
+        "url": "http://118.142.17.190:8278/now80hls/playlist.m3u8"
+      },
+      {
+        "name": "NOW 90s 00s",
+        "image": "https://i.postimg.cc/Jn7T2Zmz/now-90s00s.png",
+        "url": "http://118.142.17.190:8278/now00hls/playlist.m3u8"
+      },
+      {
+        "name": "NOW ROCK",
+        "image": "https://i.postimg.cc/BQ8g5X43/NOW-Rock-logo.png",
+        "url": "http://118.142.17.190:8278/now90hls/playlist.m3u8",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "RETRO PLUS SEÑAL 1",
+        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
+        "url": "https://video06.logicahost.com.br/retropluslive01/retropluslive01/playlist.m3u8"
+      },
+      {
+        "name": "RETRO PLUS SEÑAL 2",
+        "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
+        "url": "https://video06.logicahost.com.br/retropluslive02/retropluslive02/playlist.m3u8"
+      },
+      {
+        "name": "RADIO CAPITAL",
+        "image": "https://i.postimg.cc/4xkSmztV/Radio-Capital-logo-2020-svg.png",
+        "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8"
+      }
+    ]
+  },
+  "#27": {
     "name": "📰 NOTICIAS INTERNACIONALES",
     "samples": [
       {
