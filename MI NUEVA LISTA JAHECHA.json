@@ -6607,5 +6607,82 @@
         "status": "ok"
       }
     ]
+  },
+  "#27": {
+    "name": "⚽DEPORTES EVENTOS WEB⚽",
+    "samples": [
+      {
+        "name": "DISNEY 1",
+        "url": "https://streamxhd.com/live1.php?stream=disney1",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "DISNEY 2",
+        "url": "https://streamxhd.com/live1.php?stream=disney2",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "DISNEY 3",
+        "url": "https://streamxhd.com/live1.php?stream=disney3",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "DISNEY 4",
+        "url": "https://streamxhd.com/live1.php?stream=disney4",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "FANATIZ",
+        "url": "https://streamxhd.com/live1.php?stream=fanatiz1",
+        "icono": "https://i.postimg.cc/1RvJkGNv/images-(24).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN 1",
+        "url": "https://streamxhd.com/live2.php?stream=espn",
+        "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN 2",
+        "url": "https://streamxhd.com/live1.php?stream=espn2",
+        "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN +",
+        "url": "https://streamxhd.com/live2.php?stream=espnplus1",
+        "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN DEPORTES",
+        "url": "https://streamxhd.com/live2.php?stream=espndeportes",
+        "icono": "https://i.postimg.cc/sgJQbzfn/descarga-(5).png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "FOX DEPORTES",
+        "url": "https://streamxhd.com/live2.php?stream=fox_deportes_usa",
+        "icono": "https://i.postimg.cc/FKg6MHq3/images-(25).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN PREMIUM",
+        "url": "https://streamxhd.com/live2.php?stream=espnpremium",
+        "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "TNT SPORTS PREMIUM",
+        "url": "https://streamxhd.com/live2.php?stream=tntsports",
+        "icono": "https://i.ibb.co/vCVx3Qyc/tnt-sports-chile-logo-png-seeklogo-400914.png",
+        "type": "WEBVIEW"
+      }
+    ]
   }
 }
