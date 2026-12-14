@@ -6609,7 +6609,7 @@
     ]
   },
   "#27": {
-    "name": "⚽DEPORTES EVENTOS WEB⚽",
+    "name": "⚽DEPORTES EVENTOS WEB FULL",
     "samples": [
       {
         "name": "DISNEY 1",
@@ -6636,13 +6636,43 @@
         "type": "WEBVIEW"
       },
       {
-        "name": "FANATIZ",
-        "url": "https://streamxhd.com/live1.php?stream=fanatiz1",
-        "icono": "https://i.postimg.cc/1RvJkGNv/images-(24).jpg",
+        "name": "DISNEY 5",
+        "url": "https://streamxhd.com/live1.php?stream=disney5",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
         "type": "WEBVIEW"
       },
       {
-        "name": "ESPN 1",
+        "name": "DISNEY 6",
+        "url": "https://streamxhd.com/live1.php?stream=disney6",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "DISNEY 7",
+        "url": "https://streamxhd.com/live1.php?stream=disney7",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "DISNEY 8",
+        "url": "https://streamxhd.com/live1.php?stream=disney8",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "DISNEY 9",
+        "url": "https://streamxhd.com/live1.php?stream=disney9",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "DISNEY 10",
+        "url": "https://streamxhd.com/live1.php?stream=disney10",
+        "icono": "https://i.postimg.cc/C11wmCqn/images-(23).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN ",
         "url": "https://streamxhd.com/live2.php?stream=espn",
         "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
         "type": "WEBVIEW"
@@ -6654,21 +6684,33 @@
         "type": "WEBVIEW"
       },
       {
-        "name": "ESPN +",
-        "url": "https://streamxhd.com/live2.php?stream=espnplus1",
+        "name": "ESPN 3",
+        "url": "https://streamxhd.com/live1.php?stream=espn3",
         "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
         "type": "WEBVIEW"
       },
       {
-        "name": "ESPN DEPORTES",
-        "url": "https://streamxhd.com/live2.php?stream=espndeportes",
-        "icono": "https://i.postimg.cc/sgJQbzfn/descarga-(5).png",
+        "name": "ESPN 4",
+        "url": "https://streamxhd.com/live1.php?stream=espn4",
+        "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
         "type": "WEBVIEW"
       },
       {
-        "name": "FOX DEPORTES",
-        "url": "https://streamxhd.com/live2.php?stream=fox_deportes_usa",
-        "icono": "https://i.postimg.cc/FKg6MHq3/images-(25).jpg",
+        "name": "ESPN 5",
+        "url": "https://streamxhd.com/live1.php?stream=espn5",
+        "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN 6",
+        "url": "https://streamxhd.com/live1.php?stream=espn6",
+        "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "ESPN 7",
+        "url": "https://streamxhd.com/live1.php?stream=espn7",
+        "icono": "https://i.postimg.cc/GmFYCRSV/descarga-(4).png",
         "type": "WEBVIEW"
       },
       {
@@ -6678,9 +6720,45 @@
         "type": "WEBVIEW"
       },
       {
+        "name": "ESPN DEPORTES",
+        "url": "https://streamxhd.com/live2.php?stream=espndeportes",
+        "icono": "https://i.postimg.cc/sgJQbzfn/descarga-(5).png",
+        "type": "WEBVIEW"
+      },
+      {
         "name": "TNT SPORTS PREMIUM",
         "url": "https://streamxhd.com/live2.php?stream=tntsports",
         "icono": "https://i.ibb.co/vCVx3Qyc/tnt-sports-chile-logo-png-seeklogo-400914.png",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "FOX SPORTS ARG",
+        "url": "https://streamxhd1.com/live1.php?stream=fox1ar",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/b/be/Logo_Fox_Sports_Argentina_2023.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "FOX SPORTS 2 ARG",
+        "url": "https://streamxhd1.com/live1.php?stream=fox2ar",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdUCRW81gU8S9Dg5tp-0j5y25yLfCDt-Hg5NSv9EvUbQ&s=10",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "FOX SPORTS 3 ARG",
+        "url": "https://streamxhd1.com/live1.php?stream=fox3ar",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Logo_Fox_Sports_3_Argentina_2023.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "FOX DEPORTES",
+        "url": "https://streamxhd.com/live2.php?stream=fox_deportes_usa",
+        "icono": "https://i.postimg.cc/FKg6MHq3/images-(25).jpg",
+        "type": "WEBVIEW"
+      },
+      {
+        "name": "FANATIZ",
+        "url": "https://streamxhd.com/live1.php?stream=fanatiz1",
+        "icono": "https://i.postimg.cc/1RvJkGNv/images-(24).jpg",
         "type": "WEBVIEW"
       }
     ]
