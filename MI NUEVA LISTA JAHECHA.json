@@ -1403,6 +1403,11 @@
         "type": "CLEARKEY",
         "key": "501b209cccd323ac00bf5ac15b406cb4:34475edab991ad5e92548aebd710410a",
         "icono": "https://images.seeklogo.com/logo-png/61/2/cazetv-logo-png_seeklogo-619708.png",
+        "headers": {
+          "Origin": "https://www.primevideo.com",
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+        },
         "status": "ok"
       },
       {
