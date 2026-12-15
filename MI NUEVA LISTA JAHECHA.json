@@ -1401,7 +1401,7 @@
         "name": "CAZE TV ",
         "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
         "type": "CLEARKEY",
-        "key": "501b209cccd323ac00bf5ac15b406cb4:34475edab991ad5e92548aebd710410a",
+        "key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
         "icono": "https://images.seeklogo.com/logo-png/61/2/cazetv-logo-png_seeklogo-619708.png",
         "headers": {
           "Origin": "https://www.primevideo.com",
