@@ -1427,7 +1427,7 @@
         "name": "CAZE TV 3",
         "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/ui54qo0g6h/out/v1/620e1448188d4bbe9a28d0dd52f45bb7/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
         "type": "CLEARKEY",
-        "key": "ba6aca5a550163c38d06646bb50f04e7:516c3b471fce48a5b7a2e5ee7dd505f2",
+        "key": "516c3b471fce48a5b7a2e5ee7dd505f2:ba6aca5a550163c38d06646bb50f04e7",
         "icono": "https://images.seeklogo.com/logo-png/61/2/cazetv-logo-png_seeklogo-619708.png",
         "headers": {
           "Origin": "https://www.primevideo.com",
