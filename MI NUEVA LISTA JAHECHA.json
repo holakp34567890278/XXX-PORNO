@@ -110,12 +110,12 @@
       {
         "name": "GEN HD FULL ",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj1Aqazl7Iw_OhKB0P3dtx-rrDW2VxujCdVMraLOOU-w&s",
-        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1847.m3u8?hls"
+        "url": "https://tv.mitvparaguay.com/hls?type=hls&id=gen"
       },
       {
         "name": "LATELE  HD FULL ",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAz0cxsQUmQGs2KjZLCHlSjwSx1yu27akPMK6EckTvDg&s",
-        "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion"
+        "url": "https://tv.mitvparaguay.com/hls?type=hls&id=latele"
       },
       {
         "name": "ÑANDUTI TV HD FULL ",
@@ -146,11 +146,6 @@
         "name": "SNT HD FULL ",
         "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
         "url": "https://d1vvmx3cm628xj.cloudfront.net/0_3/index.m3u8"
-      },
-      {
-        "name": "PRUEBA ",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
-        "url": "https://streamxhd.com/live1.php?stream=disney1"
       }
     ]
   },
