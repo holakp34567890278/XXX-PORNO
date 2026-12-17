@@ -1,5 +1,5 @@
 {
-  "key": {
+  "1": {
     "name": "🇵🇾 ⚽ TIGO PY EVENTOS ",
     "samples": [
       {
@@ -64,7 +64,7 @@
       }
     ]
   },
-  "key": {
+  "2": {
     "name": "🇵🇾PARAGUAY SOLO ESTABLE FULL",
     "samples": [
       {
@@ -149,7 +149,7 @@
       }
     ]
   },
-  "key": {
+  "3": {
     "name": "🇵🇾 PARAGUAY GLOBAL",
     "samples": [
       {
@@ -574,7 +574,7 @@
       }
     ]
   },
-  "key": {
+  "4": {
     "name": "🇵🇾PARAGUAY INTERIOR",
     "samples": [
       {
@@ -734,7 +734,7 @@
       }
     ]
   },
-  "key": {
+  "5": {
     "name": "🇦🇷ARGENTINA GLOBAL",
     "samples": [
       {
@@ -964,7 +964,7 @@
       }
     ]
   },
-  "key": {
+  "6": {
     "name": "⚽ DEPORTES GLOBAL",
     "samples": [
       {
@@ -1583,7 +1583,7 @@
       }
     ]
   },
-  "key": {
+  "7": {
     "name": "🏆 OTROS DEPORTES",
     "samples": [
       {
@@ -1704,7 +1704,7 @@
       }
     ]
   },
-  "key": {
+  "8": {
     "name": "⚽ PACK DSPORTS FULL",
     "samples": [
       {
@@ -1730,7 +1730,7 @@
       }
     ]
   },
-  "key ": {
+  "9": {
     "name": "⚽ DEPORTES BRASIL PREMIUM ",
     "samples": [
       {
@@ -1871,7 +1871,7 @@
       }
     ]
   },
-  "key ": {
+  "10": {
     "name": "⚽ DEPORTES VARIADOS FULL",
     "samples": [
       {
@@ -2566,7 +2566,7 @@
       }
     ]
   },
-  "key": {
+  "11": {
     "name": "🇧🇷CANALES DE BRASIL",
     "samples": [
       {
@@ -2640,7 +2640,7 @@
       }
     ]
   },
-  "key": {
+  "11": {
     "name": "🇪🇸 TV ESPAÑA ",
     "samples": [
       {
@@ -3577,7 +3577,7 @@
       }
     ]
   },
-  "key": {
+  "12": {
     "name": "🎬 PACK HBO FULL",
     "samples": [
       {
@@ -3702,7 +3702,7 @@
       }
     ]
   },
-  "key": {
+  "13": {
     "name": "🎬 CINE Y SERIES",
     "samples": [
       {
@@ -4190,7 +4190,7 @@
       }
     ]
   },
-  "key": {
+  "14": {
     "name": "🎬 PACK UNIVERSAL",
     "samples": [
       {
@@ -4395,7 +4395,7 @@
       }
     ]
   },
-  "key": {
+  "15": {
     "name": "SONY CINEMAS Y VARIADOS",
     "samples": [
       {
@@ -5447,7 +5447,7 @@
       }
     ]
   },
-  "key ": {
+  "16": {
     "name": "🎬 RUNTIME FULL",
     "samples": [
       {
@@ -5512,7 +5512,7 @@
       }
     ]
   },
-  "key": {
+  "17": {
     "name": "🎬 FREE TV FULL",
     "samples": [
       {
@@ -5557,7 +5557,7 @@
       }
     ]
   },
-  "key ": {
+  "18": {
     "name": "🎃 ESPECIAL HALLOWEEN FULL",
     "samples": [
       {
@@ -5577,7 +5577,7 @@
       }
     ]
   },
-  "key": {
+  "19": {
     "name": "🍿 PLUTO TV FULL",
     "samples": [
       {
@@ -6607,7 +6607,7 @@
       }
     ]
   },
-  "key": {
+  "20": {
     "name": "📺TELEMUNDO FULL",
     "samples": [
       {
@@ -6632,7 +6632,7 @@
       }
     ]
   },
-  "key": {
+  "21": {
     "name": "🧸 INFANTILES",
     "samples": [
       {
@@ -7095,7 +7095,7 @@
       }
     ]
   },
-  "key": {
+  "22": {
     "name": "🌍 DOCUMENTALES Y CULTURALES",
     "samples": [
       {
@@ -7486,7 +7486,7 @@
       }
     ]
   },
-  "key": {
+  "23": {
     "name": "❤️ NOVELAS Y ENTRETENIMIENTO",
     "samples": [
       {
@@ -7694,7 +7694,7 @@
       }
     ]
   },
-  "key": {
+  "24": {
     "name": "🙏 RELIGIOSOS",
     "samples": [
       {
@@ -7744,7 +7744,7 @@
       }
     ]
   },
-  "key": {
+  "25": {
     "name": "🎵 MÚSICA",
     "samples": [
       {
@@ -8921,7 +8921,7 @@
       }
     ]
   },
-  "key": {
+  "26": {
     "name": "📰 NOTICIAS INTERNACIONALES",
     "samples": [
       {
@@ -9174,7 +9174,7 @@
       }
     ]
   },
-  "key": {
+  "27": {
     "name": "⚽DEPORTES WEB EVENTOS Y CANALES IMPORTANTES ",
     "samples": [
       {
